@@ -7,10 +7,11 @@
 
 // cpp both include rm
 // 在合并的包里，可能需要更改路径了？
+// modified
+#include "serial_driver_base/crc.hpp"
+
+// unchanged
 #include <serial_driver/serial_driver.hpp>
-#include "txt_serial_driver/crc.hpp"
-#include "txt_serial_driver/packet.hpp"
-#include "txt_serial_driver/txt_serial_driver.hpp"
 
 // cpp both include C++ system
 #include <cstdint>
@@ -28,7 +29,7 @@ SerialDriverBase::SerialDriverBase(){}
 
 SerialDriverBase::~SerialDriverBase(){}
 
-// 上位机下位机完全相同definition的函数
+// 上C板下C板完全相同definition的函数
 
 void SerialDriverBase::getParams()
 {

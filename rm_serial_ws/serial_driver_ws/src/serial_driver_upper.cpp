@@ -1,4 +1,4 @@
-// NUC与上位机通信
+// NUC与上C板通信
 
 #include "serial_driver_upper.hpp"
 
@@ -7,12 +7,15 @@
 
 #include <tf2_geometry_msgs/tf2_geometry_msgs.hpp>
 
+// packet.hpp is declared differently for upper and lower; while crc.hpp is the same.
+#include "serial_driver_upper/packet.hpp"
+
 namespace serial_driver_upper{
 
 // constructor destructor
 
 SerialDriverUpper::SerialDriverUpper(const rclcpp::NodeOptions & options)
-: Node("txt_serial_driver", options),
+: Node("serial_driver_upper", options),
   owned_ctx_{new IoContext(2)},
   serial_driver_{new drivers::serial_driver::SerialDriver(*owned_ctx_)}
 {
@@ -62,7 +65,7 @@ SerialDriverUpper::SerialDriverUpper(const rclcpp::NodeOptions & options)
     "/test_msg", rclcpp::SensorDataQoS(),
     std::bind(&SerialDriverUpper::sendData, this, std::placeholders::_1));
 }
-// 其实上位机下位机的destructor函数完全一样，但是还是在上位机、下位机这两个衍生类中都写了。
+
 SerialDriverUpper::~SerialDriverUpper()
 {
   if (receive_thread_.joinable()) {
@@ -78,13 +81,14 @@ SerialDriverUpper::~SerialDriverUpper()
   }
 }
 
-// 上位机下位机完全相同的函数，写在了基类SerialDriverBase里。
+// 上C板下C板完全相同的函数，写在了基类SerialDriverBase里。
 
-// 上位机下位机都有的函数名，但是定义不同。这里是上位机。
+// 上C板下C板都有的函数名，但是定义不同。这里是上C板。
 void SerialDriverUpper::receiveData()
 {
   std::vector<uint8_t> header(1);
   std::vector<uint8_t> data;
+
   data.reserve(sizeof(ReceivePacket));
 
   while (rclcpp::ok()) {
@@ -109,12 +113,32 @@ void SerialDriverUpper::receiveData()
           RCLCPP_INFO(get_logger(), "[Receive] aim_y %f!", packet.aim_y);
           RCLCPP_INFO(get_logger(), "[Receive] aim_z %f!", packet.aim_z);
 
-          // LOG [Receive] [Receive] rpy
+          // LOG [Receive] rpy
           RCLCPP_INFO(get_logger(), "[Receive] roll %f!", packet.roll);
           RCLCPP_INFO(get_logger(), "[Receive] pitch %f!", packet.pitch);
           RCLCPP_INFO(get_logger(), "[Receive] yaw %f!", packet.yaw);
 
+          // // LOG [Receive] remote control
+          // // LOG [Receive] header
+          // RCLCPP_INFO(get_logger(), "[Receive] header %u!", packet.header);
+
+          // // LOG [Receive] linear velocities
+          // RCLCPP_INFO(get_logger(), "[Receive] linear_vx %f!", packet.linear_vx);
+          // RCLCPP_INFO(get_logger(), "[Receive] linear_vy %f!", packet.linear_vy);
+          // RCLCPP_INFO(get_logger(), "[Receive] linear_vz %f!", packet.linear_vz);
+
+          // // LOG [Receive] angular velocities
+          // RCLCPP_INFO(get_logger(), "[Receive] angular_x %f!", packet.angular_x);
+          // RCLCPP_INFO(get_logger(), "[Receive] angular_y %f!", packet.angular_y);
+          // RCLCPP_INFO(get_logger(), "[Receive] angular_z %f!", packet.angular_z);
+
+          // // LOG [Receive] checksum
+          // RCLCPP_INFO(get_logger(), "[Receive] checksum %u!", packet.checksum);
+          
           RCLCPP_INFO(get_logger(), "----------------------------");
+
+     
+
 
           if (!initial_set_param_ || packet.detect_color != previous_receive_color_) {
             setParam(rclcpp::Parameter("detect_color", packet.detect_color));
@@ -190,7 +214,7 @@ void SerialDriverUpper::sendData(const rm_decision_interfaces::msg::TestMsg::Sha
   }
 }
 
-// 上位机特有的函数名
+// 上C板特有的函数名
 void SerialDriverUpper::setParam(const rclcpp::Parameter & param)
 {
   if (!detector_param_client_->service_is_ready()) {
@@ -229,7 +253,7 @@ void SerialDriverUpper::resetTracker()
 }
 
 }
-// 上位机include
+// 上C板include
 #include "rclcpp_components/register_node_macro.hpp"
 // Register the component with class_loader.
 // This acts as a sort of entry point, allowing the component to be discoverable when its library

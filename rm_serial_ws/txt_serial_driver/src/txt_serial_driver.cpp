@@ -1,7 +1,7 @@
 // Copyright (c) 2022 ChenJun
 // Licensed under the Apache-2.0 License.
 
-// 上位机与NUC通信
+// 上C板与NUC通信
 
 // cpp both include ROS2
 #include <rclcpp/logging.hpp>
@@ -102,7 +102,7 @@ RMSerialDriver::~RMSerialDriver()
   }
 }
 
-// 上位机下位机都有的函数名，且定义完全相同。
+// 上C板下C板都有的函数名，且定义完全相同。
 void RMSerialDriver::getParams()
 {
   using FlowControl = drivers::serial_driver::FlowControl;
@@ -202,7 +202,7 @@ void RMSerialDriver::reopenPort()
   }
 }
 
-// 上位机下位机都有的函数名，但是定义不同。这里是上位机。
+// 上C板下C板都有的函数名，但是定义不同。这里是上C板。
 void RMSerialDriver::receiveData()
 {
   std::vector<uint8_t> header(1);
@@ -313,7 +313,7 @@ void RMSerialDriver::sendData(const rm_decision_interfaces::msg::TestMsg::Shared
 }
 
 
-// 上位机特有的函数名
+// 上C板特有的函数名
 void RMSerialDriver::setParam(const rclcpp::Parameter & param)
 {
   if (!detector_param_client_->service_is_ready()) {
@@ -353,7 +353,7 @@ void RMSerialDriver::resetTracker()
 
 }  // namespace txt_serial_driver
 
-// 上位机include
+// 上C板include
 #include "rclcpp_components/register_node_macro.hpp"
 
 // Register the component with class_loader.

@@ -1,4 +1,4 @@
-// 下位机与NUC通信
+// 下C板与NUC通信
 
 // cpp both include ROS2
 #include <rclcpp/logging.hpp>
@@ -62,7 +62,7 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
   }
 
   // Create Subscription
-  // 这里设置一个回调而不是在 SendData() 中增加一个外层循环，是为了方便后续拓展，因为上位机发送信息给下位机肯定是通过获取话题数据
+  // 这里设置一个回调而不是在 SendData() 中增加一个外层循环，是为了方便后续拓展，因为上C板发送信息给下C板肯定是通过获取话题数据
   // 详细解释：每当新的 sensor_msgs::msg::Imu 消息发布到 /imu 话题时，sendData() 函数会被调用，将消息作为参数传递给它，从而触发数据发送操作。
   // 使用时请注意修改这里~ 将 imu_sub_ 更改为你需要订阅的话题 
   // imu_sub_ = this->create_subscription<sensor_msgs::msg::Imu>(
@@ -89,7 +89,7 @@ RMSerialDriver::~RMSerialDriver()
   }
 }
 
-// 上位机下位机都有的函数名，且定义完全相同。
+// 上C板下C板都有的函数名，且定义完全相同。
 void RMSerialDriver::getParams()
 {
   using FlowControl = drivers::serial_driver::FlowControl;
@@ -190,7 +190,7 @@ void RMSerialDriver::reopenPort()
 }
 
 
-// 上位机下位机都有的函数名，但是定义不同。这里是下位机。
+// 上C板下C板都有的函数名，但是定义不同。这里是下C板。
 
 void RMSerialDriver::receiveData()
 {
@@ -303,7 +303,7 @@ void RMSerialDriver::sendData(const geometry_msgs::msg::Twist msg)
 
 }// namespace test_serial_driver
 
-//下位机include
+//下C板include
 #include "rclcpp_components/register_node_macro.hpp"
 
 // Register the component with class_loader.

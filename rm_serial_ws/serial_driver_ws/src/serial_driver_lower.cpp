@@ -1,9 +1,12 @@
-// NUC与下位机通信
+// NUC与下C板通信
 
 #include "serial_driver_lower.hpp"
 
 // cpp lower include
 #include <sensor_msgs/msg/imu.hpp>
+
+// packet.hpp is declared differently for upper and lower; while crc.hpp is the same.
+#include "serial_driver_lower/packet.hpp"
 
 namespace serial_driver_upper{
 
@@ -43,7 +46,7 @@ SerialDriverLower::SerialDriverLower(const rclcpp::NodeOptions & options)
   }
 
   // Create Subscription
-  // 这里设置一个回调而不是在 SendData() 中增加一个外层循环，是为了方便后续拓展，因为上位机发送信息给下位机肯定是通过获取话题数据
+  // 这里设置一个回调而不是在 SendData() 中增加一个外层循环，是为了方便后续拓展，因为上C板发送信息给下C板肯定是通过获取话题数据
   // 详细解释：每当新的 sensor_msgs::msg::Imu 消息发布到 /imu 话题时，sendData() 函数会被调用，将消息作为参数传递给它，从而触发数据发送操作。
   // 使用时请注意修改这里~ 将 imu_sub_ 更改为你需要订阅的话题 
   // imu_sub_ = this->create_subscription<sensor_msgs::msg::Imu>(
@@ -55,7 +58,6 @@ SerialDriverLower::SerialDriverLower(const rclcpp::NodeOptions & options)
     std::bind(&SerialDriverLower::sendData, this, std::placeholders::_1));
 }
 
-// 其实上位机下位机的destructor函数完全一样，但是还是在上位机、下位机这两个衍生类中都写了。
 SerialDriverLower::~SerialDriverLower()
 {
   if (receive_thread_.joinable()) {
@@ -71,9 +73,9 @@ SerialDriverLower::~SerialDriverLower()
   }
 }
 
-// 上位机下位机完全相同的函数，写在了基类SerialDriverBase里。
+// 上C板下C板完全相同的函数，写在了基类SerialDriverBase里。
 
-// 上位机下位机都有的函数名，但是定义不同。这里是下位机。
+// 上C板下C板都有的函数名，但是定义不同。这里是下C板。
 
 void SerialDriverLower::receiveData()
 {
@@ -182,14 +184,10 @@ void SerialDriverLower::sendData(const geometry_msgs::msg::Twist msg)
   // }
 }
 
-
-
-}
-
-//下位机include
+//下C板include
 #include "rclcpp_components/register_node_macro.hpp"
 
 // Register the component with class_loader.
 // This acts as a sort of entry point, allowing the component to be discoverable when its library
 // is being loaded into a running process.
-RCLCPP_COMPONENTS_REGISTER_NODE(serial_driver_lower::SerialDriverUpper)
+RCLCPP_COMPONENTS_REGISTER_NODE(serial_driver_lower::SerialDriverLower)

@@ -1,7 +1,7 @@
 // Copyright (c) 2022 ChenJun
 // Licensed under the Apache-2.0 License.
 
-// 上位机与NUC通信
+// 上C板与NUC通信
 
 #ifndef TXT_SERIAL_DRIVER__RM_SERIAL_DRIVER_HPP_
 #define TXT_SERIAL_DRIVER__RM_SERIAL_DRIVER_HPP_
