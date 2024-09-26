@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>serial_driver_ws</name>
+  <version>0.0.1</version>
+  <description>The serial_driver_ws package</description>
+
+  <maintainer email="user@example.com">Your Name</maintainer>
+
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- depend: build, export, and execution dependency -->
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <!-- <depend>visualization_msgs</depend> -->
+  <depend>serial_driver</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>auto_aim_interfaces</depend>
+  <depend>rm_decision_interfaces</depend>
+  <depend>std_srvs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
