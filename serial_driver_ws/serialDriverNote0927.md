@@ -7,8 +7,10 @@
         - 根据`USB.h`更改了`packet.hpp`
     3. 第三次，2024/9/26-27
         - 解决了一些编译问题，现在基本能成功编译到`serial_driver_ws`包，并看其中的代码错误。
-        - 解决了一些代码错误，主要是依赖的问题。更改了CMakeLists.
-        - 目前的问题：`#include<serial_driver/serial_driver.hpp>`找不到包。
+        - 解决了一些代码错误，主要是依赖的问题。更改了`CMakeLists.txt`.
+    4. 第四次，2024/9/27
+        - 在`CMakeLists.txt`中加入了一些本来应该加入但是没有加入的东西。
+        - **目前问题：关于`serial_driver_lower.cpp`中缺少一个函数的问题。**
 
 ## 1. 给原本的test_serial_driver和txt_serial_driver包添加了注释
 - test和txt_serial_driver的.hpp和.cpp文件中，添加了注释，标注了两个文件相同与不同的include和函数。
@@ -143,10 +145,42 @@ serial_driver_ws
 ## 6. （待办）sendData, receiveData中，处理遥控器packet
 - 原先：只接收一个包;现在：还需要接收遥控器传来的包。
 
-## 7. 调整工作空间的结构；尝试编译
+## 7. 调整工作空间的结构
+
+## 8. 尝试编译
 - 有时编译`rm_vision_ws`的时候会死机；但是`serial_driver_ws`是在它之前编译的，我只需要看`serial_driver_ws`的报错（从而修改代码），所以可以不用编译所有的东西，而是在看到我想要的报错之后就停止。
 
-## 8. （进行中）根据`serial_driver_ws`报错，更改代码
-- 基本上都是因为依赖关系而报错。更改了CMakeLists的ament_target_dependencies，在参数中加了一些包。还有一些更改过的路径，也更新了。
-- 但是，有一个依赖关系没有解决：`serial_driver_base.hpp` 开头`#include <serial_driver/serial_driver.hpp>`报错，说找不到包。（另外这个include语句是原封不动地从之前的`test`和`txt_serial_driver.hpp`那里抄过来的）。由于这个括号是尖括号而不是双引号，我认为这个`serial_driver`应该是ros2的一个包，而不是自己写的包。然而，当我询问github copilot的时候，他说ros2没有一个叫做serial_driver的包。我现在不知道该怎么得到这个包。
-- 另外，`rm_vision_ws`里有一个`rm_serial_driver`的包，但我认为和这个没关系，也没有重名。
+## 9. 在CMakeLists.txt当中补充一些应该有的东西
+- 主要增添了三个地方：
+    1. `find_package(<package_name> REQUIRED)`
+    2. `include_directories(include${<package_name>_INCLUDE_DIRS}`
+    3. `ament_target_dependencies()`
+        - e.g.
+```cmake
+add_executable(serial_driver_lower src/serial_driver_lower.cpp)
+    ament_target_dependencies(
+    serial_driver_lower 
+    rclcpp 
+    std_msgs 
+    geometry_msgs
+    visualization_msgs 
+    rm_decision_interfaces 
+    sensor_msgs
+    class_loader # the last line in serial_driver_lower.cpp
+)
+```
+- 这三个地方应该包括这些包：所有<>用尖括号括起来的，在.cpp或者.hpp文件中被include的包。
+    - 不需要包括：`<memory>``<vector>`这些cpp包。
+    - 如果是衍生类，`ament_target_dependencies()`中不需要包括它的父类，否则报错。
+- `class_loader`这个包好像并没有被include, 在代码中搜索不到；然而是在.cpp文件末尾的#include ...macro那里，显示报错，显示没有`class_loader`. 至于末尾的那个include到底做了什么，这个我还不清楚。
+- 换行的时候不需要backslash，直接换行就行。
+
+## 10. (待办)解决代码报错
+- 出现了一些我不知道怎么处理的报错，例如
+```
+sentry_ws_udpate0923/serial_driver_ws/src/serial_driver_lower.cpp:3:
+/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/bounded_vector.hpp:477:3: error: ‘emplace_back’ function uses ‘auto’ type specifier without trailing return type
+  477 |   auto
+      |   ^~~~
+/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/bounded_vector.hpp:477:3: note: deduced return type only available with ‘-std=c++14’ or ‘-std=gnu++14’
+```
