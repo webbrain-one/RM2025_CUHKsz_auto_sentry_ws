@@ -22,7 +22,7 @@ namespace ext_serial_driver
 {
 RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
 : Node("ext_serial_driver", options),
-  owned_ctx_{new IoContext(3)},
+  owned_ctx_{new IoContext(4)},
   up_serial_driver_{new drivers::serial_driver::SerialDriver(*owned_ctx_)},
   down_serial_driver_{new drivers::serial_driver::SerialDriver(*owned_ctx_)}
 {
