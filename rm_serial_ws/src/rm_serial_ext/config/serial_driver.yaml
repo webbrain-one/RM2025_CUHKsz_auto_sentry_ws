@@ -1,0 +1,10 @@
+/rm_serial_ext:
+  ros__parameters:
+    up_device_name: /dev/ttyACM0
+    down_device_name: /dev/ttyACM1
+    up_baud_rate: 115200
+    down_baud_rate: 115200
+    flow_control: none
+    parity: none
+    stop_bits: "1"
+
