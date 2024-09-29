@@ -8,3 +8,13 @@
 ```bash
 ros2 launch rm_serial_ext serial_driver.launch.py
 ```
+
+固定串口ttyACM0, ttyACM1
+```bash
+udevadm info /dev/ttyUSB0
+udevadm info /dev/ttyUSB1
+sudo gedit serial.rules   //需要权限
+// 输入
+ACTION=="add",KERNELS=="1-4:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="up_serial"
+ACTION=="add",KERNELS=="1-1:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="down_serial"
+```
