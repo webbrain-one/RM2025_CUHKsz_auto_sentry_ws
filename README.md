@@ -13,6 +13,7 @@ ros2 launch rm_serial_ext serial_driver.launch.py
 ```bash
 udevadm info /dev/ttyUSB0
 udevadm info /dev/ttyUSB1
+cd /etc/udev/rules.d
 sudo gedit serial.rules   //需要权限
 // 输入
 ACTION=="add",KERNELS=="1-4:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="up_serial"
