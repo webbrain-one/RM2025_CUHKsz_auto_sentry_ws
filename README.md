@@ -17,4 +17,9 @@ sudo gedit serial.rules   //需要权限
 // 输入
 ACTION=="add",KERNELS=="1-4:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="up_serial"
 ACTION=="add",KERNELS=="1-1:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="down_serial"
+
+// 拔掉usb输入
+sudo service udev reload
+sudo service udev restart
+
 ```
