@@ -110,6 +110,11 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
   rc_vel_sub_ = this->create_subscription<rm_decision_interfaces::msg::TestMsg>(
     "/rc", 100,
     std::bind(&RMSerialDriver::sendRCData, this, std::placeholders::_1));
+
+  // Create Subscription
+  target_sub_ = this->create_subscription<auto_aim_interfaces::msg::Target>(
+    "/tracker/target", rclcpp::SensorDataQoS(),
+    std::bind(&RMSerialDriver::sendData, this, std::placeholders::_1));
 }
 
 RMSerialDriver::~RMSerialDriver()
@@ -366,6 +371,47 @@ void RMSerialDriver::sendRCData(const rm_decision_interfaces::msg::TestMsg msg)
       reopenDownPort();
     }
   // }
+}
+
+void RMSerialDriver::sendData(const auto_aim_interfaces::msg::Target::SharedPtr msg)
+{
+  const static std::map<std::string, uint8_t> id_unit8_map{
+    {"", 0},  {"outpost", 0}, {"1", 1}, {"1", 1},     {"2", 2},
+    {"3", 3}, {"4", 4},       {"5", 5}, {"guard", 6}, {"base", 7}};
+
+  try {
+    SendPacket packet;
+    packet.tracking = msg->tracking;
+    packet.id = id_unit8_map.at(msg->id);
+    packet.armors_num = msg->armors_num;
+    packet.x = msg->position.x;
+    packet.y = msg->position.y;
+    packet.z = msg->position.z;
+    packet.yaw = msg->yaw;
+    packet.vx = msg->velocity.x;
+    packet.vy = msg->velocity.y;
+    packet.vz = msg->velocity.z;
+    packet.v_yaw = msg->v_yaw;
+    packet.r1 = msg->radius_1;
+    packet.r2 = msg->radius_2;
+    packet.dz = msg->dz;
+    ext_crc16::Append_CRC16_Check_Sum(reinterpret_cast<uint8_t *>(&packet), sizeof(packet));
+
+    std::vector<uint8_t> data = toVector(packet);
+
+    down_serial_driver_->port()->send(data);
+
+    // LOG [Send] packet.tracking
+    // RCLCPP_INFO(get_logger(), "[Send] packet.tracking %d!", packet.tracking);
+
+    std_msgs::msg::Float64 latency;
+    latency.data = (this->now() - msg->header.stamp).seconds() * 1000.0;
+    RCLCPP_DEBUG_STREAM(get_logger(), "Total latency: " + std::to_string(latency.data) + "ms");
+    latency_pub_->publish(latency);
+  } catch (const std::exception & ex) {
+    RCLCPP_ERROR(get_logger(), "Error while sending data: %s", ex.what());
+    reopenDownPort();
+  }
 }
 
 void RMSerialDriver::getParams()

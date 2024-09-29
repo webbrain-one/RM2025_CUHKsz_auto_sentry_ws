@@ -144,9 +144,6 @@ struct SendPacket
   float r1; //椭圆的长轴和短轴
   float r2;
   float dz;
-  bool Yaw_Start;
-  bool Shoot_System_Start;
-  bool Auto_Control;
 
   uint16_t checksum = 0; //CRC校验的冗余码
   

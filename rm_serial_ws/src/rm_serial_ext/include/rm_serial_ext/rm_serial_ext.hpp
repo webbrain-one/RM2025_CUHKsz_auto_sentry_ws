@@ -46,6 +46,7 @@ private:
 
   void sendNavData(const geometry_msgs::msg::Twist msg);
   void sendRCData(const rm_decision_interfaces::msg::TestMsg msg);
+  void sendData(auto_aim_interfaces::msg::Target::SharedPtr msg);
 
   void reopenUpPort();
 
@@ -100,6 +101,8 @@ private:
   // Broadcast tf from odom to gimbal_link
   double timestamp_offset_ = 0;
   std::unique_ptr<tf2_ros::TransformBroadcaster> tf_broadcaster_;
+
+  rclcpp::Subscription<auto_aim_interfaces::msg::Target>::SharedPtr target_sub_;
 
   // For debug usage
   rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr latency_pub_;
