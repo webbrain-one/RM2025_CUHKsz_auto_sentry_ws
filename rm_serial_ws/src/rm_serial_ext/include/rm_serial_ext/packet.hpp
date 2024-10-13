@@ -123,6 +123,11 @@ struct DownReceivePacket
   float aim_x; //瞄准的点的位置
   float aim_y;
   float aim_z;
+
+  float linear_vx;
+  float linear_vy;
+  float linear_vw;
+  uint8_t mode;
   uint16_t checksum = 0;
 } __attribute__((packed));
 

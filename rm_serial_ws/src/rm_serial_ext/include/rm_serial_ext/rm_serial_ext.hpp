@@ -24,6 +24,7 @@
 #include <memory>
 #include <string>
 #include <thread>
+#include <mutex>
 #include <vector>
 
 #include "auto_aim_interfaces/msg/target.hpp"
@@ -110,6 +111,8 @@ private:
 
   std::thread up_receive_thread_;
   std::thread down_receive_thread_;
+
+  std::mutex transmit_mutex;
 };
 }  // namespace rm_serial_driver
 

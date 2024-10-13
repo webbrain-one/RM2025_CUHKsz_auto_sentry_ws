@@ -21,7 +21,7 @@
 namespace ext_serial_driver
 {
 RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
-: Node("ext_serial_driver", options),
+: Node("rm_serial_ext", options),
   owned_ctx_{new IoContext(4)},
   up_serial_driver_{new drivers::serial_driver::SerialDriver(*owned_ctx_)},
   down_serial_driver_{new drivers::serial_driver::SerialDriver(*owned_ctx_)}
@@ -73,7 +73,7 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
     down_serial_driver_->init_port(down_device_name_, *down_device_config_);
     if (!down_serial_driver_->port()->is_open()) {
       down_serial_driver_->port()->open();
-      up_receive_thread_ = std::thread(&RMSerialDriver::receiveDownData, this);
+      down_receive_thread_ = std::thread(&RMSerialDriver::receiveDownData, this);
 
       // LOG
       RCLCPP_INFO(get_logger(), "down serial open OK!");
@@ -106,10 +106,6 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
   cmd_vel_sub_ = this->create_subscription<geometry_msgs::msg::Twist>(
     "/cmd_vel", 100,
     std::bind(&RMSerialDriver::sendNavData, this, std::placeholders::_1));
-
-  rc_vel_sub_ = this->create_subscription<rm_decision_interfaces::msg::TestMsg>(
-    "/rc", 100,
-    std::bind(&RMSerialDriver::sendRCData, this, std::placeholders::_1));
 
   // Create Subscription
   target_sub_ = this->create_subscription<auto_aim_interfaces::msg::Target>(
@@ -204,31 +200,7 @@ void RMSerialDriver::receiveUpData()
         } else {
           RCLCPP_ERROR(get_logger(), "CRC error!");
         }
-      } else if(header[0] == 0x12){
-        data.resize(sizeof(RCSendPacket) - 1);
-        up_serial_driver_->port()->receive(data);
-
-        data.insert(data.begin(), header[0]);
-        RCSendPacket packet = fromVector(data);
-
-        bool crc_ok =
-          ext_crc16::Verify_CRC16_Check_Sum(reinterpret_cast<const uint8_t *>(&packet), sizeof(packet));
-        if (crc_ok) {
-
-          RCLCPP_INFO(get_logger(), "CRC OK!");
-
-          // receive rc
-          rc_msg_.linear_vx = packet.linear_vx;
-          rc_msg_.linear_vy = packet.linear_vy;
-          rc_msg_.linear_vw = packet.linear_vw;
-          rc_msg_.mode = packet.mode;
-
-          rc_msg_pub_->publish(rc_msg_);
-        } else {
-          RCLCPP_ERROR(get_logger(), "CRC error!");
-        }        
-      }
-      else {
+      } else {
         RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 20, "Invalid header: %02X", header[0]);
       }
     } catch (const std::exception & ex) {
@@ -260,8 +232,25 @@ void RMSerialDriver::receiveDownData()
           ext_crc16::Verify_CRC16_Check_Sum(reinterpret_cast<const uint8_t *>(&packet), sizeof(packet));
         
         if (crc_ok) {
-
           RCLCPP_INFO(get_logger(), "CRC OK!");
+          try{
+            RCSendPacket rc_packet;
+
+            rc_packet.linear_vx = packet.linear_vx;
+            rc_packet.linear_vy = packet.linear_vy;
+            rc_packet.linear_vw = packet.linear_vw;
+            rc_packet.mode = packet.mode;
+
+            ext_crc16::Append_CRC16_Check_Sum(reinterpret_cast<uint8_t *>(&rc_packet), sizeof(rc_packet));
+
+            std::vector<uint8_t> rc_data = toVector(rc_packet);
+            std::lock_guard<std::mutex> lockf(transmit_mutex);
+            up_serial_driver_->port()->send(data);
+          }catch (const std::exception & ex) {
+            RCLCPP_ERROR(get_logger(), "Error while sending data: %s", ex.what());
+            reopenUpPort();
+          }
+
 
           // LOG [Receive] aim_xyz
           RCLCPP_INFO(get_logger(), "[Receive] aim_x %f!", packet.aim_x);
@@ -304,7 +293,8 @@ void RMSerialDriver::receiveDownData()
         } else {
           RCLCPP_ERROR(get_logger(), "CRC error!");
         }
-      } else {
+      }
+      else {
         RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 20, "Invalid header: %02X", header[0]);
       }
     } catch (const std::exception & ex) {
@@ -364,11 +354,11 @@ void RMSerialDriver::sendRCData(const rm_decision_interfaces::msg::TestMsg msg)
 
       std::vector<uint8_t> data = toVector(packet);
 
-      down_serial_driver_->port()->send(data);
+      up_serial_driver_->port()->send(data);
 
     } catch (const std::exception & ex) {
       RCLCPP_ERROR(get_logger(), "Error while sending data: %s", ex.what());
-      reopenDownPort();
+      reopenUpPort();
     }
   // }
 }
