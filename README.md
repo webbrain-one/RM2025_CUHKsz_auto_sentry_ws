@@ -20,6 +20,9 @@ sudo gedit rm_serial.rules   //需要权限
 ACTION=="add",KERNELS=="1-4:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="up_serial"
 ACTION=="add",KERNELS=="1-1:1.0",SUBSYSTEMS=="usb",MODE:="0777",SYMLINK+="down_serial"
 
+down_serial是黑色线连蓝色口
+up_serial是下面那个口
+
 // 拔掉usb输入
 sudo service udev reload
 sudo service udev restart
