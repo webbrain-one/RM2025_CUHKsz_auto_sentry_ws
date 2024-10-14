@@ -45,7 +45,8 @@ private:
   void receiveUpData();
   void receiveDownData();
 
-  void sendNavData(const geometry_msgs::msg::Twist msg);
+  // void sendNavData(const geometry_msgs::msg::Twist msg);
+  void sendNavData();
   void sendRCData();
   void sendData(auto_aim_interfaces::msg::Target::SharedPtr msg);
 

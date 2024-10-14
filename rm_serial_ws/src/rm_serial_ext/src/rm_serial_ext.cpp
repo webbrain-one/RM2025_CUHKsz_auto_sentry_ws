@@ -103,9 +103,9 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
   //   "/imu", rclcpp::SensorDataQoS(),
   //   std::bind(&RMSerialDriver::sendData, this, std::placeholders::_1));
   
-  cmd_vel_sub_ = this->create_subscription<geometry_msgs::msg::Twist>(
-    "/cmd_vel", 100,
-    std::bind(&RMSerialDriver::sendNavData, this, std::placeholders::_1));
+  // cmd_vel_sub_ = this->create_subscription<geometry_msgs::msg::Twist>(
+  //   "/cmd_vel", 100,
+  //   std::bind(&RMSerialDriver::sendNavData, this, std::placeholders::_1));
 
   // Create Subscription
   target_sub_ = this->create_subscription<auto_aim_interfaces::msg::Target>(
@@ -113,7 +113,7 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
     std::bind(&RMSerialDriver::sendData, this, std::placeholders::_1));
   
   timer_transmit = this->create_wall_timer(
-    std::chrono::milliseconds(1), std::bind(&RMSerialDriver::sendRCData, this));
+    std::chrono::milliseconds(1), std::bind(&RMSerialDriver::sendNavData, this));
 }
 
 RMSerialDriver::~RMSerialDriver()
@@ -333,11 +333,11 @@ void RMSerialDriver::sendNavData(const geometry_msgs::msg::Twist msg)
 
       std::vector<uint8_t> data = toVector(packet);
 
-      up_serial_driver_->port()->send(data);
+      down_serial_driver_->port()->send(data);
 
     } catch (const std::exception & ex) {
       RCLCPP_ERROR(get_logger(), "Error while sending data: %s", ex.what());
-      reopenUpPort();
+      reopenDownPort();
     }
   // }
 }
