@@ -111,6 +111,9 @@ RMSerialDriver::RMSerialDriver(const rclcpp::NodeOptions & options)
   target_sub_ = this->create_subscription<auto_aim_interfaces::msg::Target>(
     "/tracker/target", rclcpp::SensorDataQoS(),
     std::bind(&RMSerialDriver::sendData, this, std::placeholders::_1));
+  
+  timer_transmit = this->create_wall_timer(
+    std::chrono::milliseconds(1), std::bind(&RMSerialDriver::sendRCData, this));
 }
 
 RMSerialDriver::~RMSerialDriver()
@@ -233,36 +236,36 @@ void RMSerialDriver::receiveDownData()
         
         if (crc_ok) {
           RCLCPP_INFO(get_logger(), "CRC OK!");
-          try{
-            RCSendPacket rc_packet;
+          // try{
+          //   RCSendPacket rc_packet;
 
-            rc_packet.linear_vx = packet.linear_vx;
-            rc_packet.linear_vy = packet.linear_vy;
-            rc_packet.linear_vw = packet.linear_vw;
-            rc_packet.mode = packet.mode;
+          //   rc_packet.linear_vx = packet.linear_vx;
+          //   rc_packet.linear_vy = packet.linear_vy;
+          //   rc_packet.linear_vw = packet.linear_vw;
+          //   rc_packet.mode = packet.mode;
 
-            ext_crc16::Append_CRC16_Check_Sum(reinterpret_cast<uint8_t *>(&rc_packet), sizeof(rc_packet));
+          //   ext_crc16::Append_CRC16_Check_Sum(reinterpret_cast<uint8_t *>(&rc_packet), sizeof(rc_packet));
 
-            std::vector<uint8_t> rc_data = toVector(rc_packet);
-            std::lock_guard<std::mutex> lockf(transmit_mutex);
-            up_serial_driver_->port()->send(data);
-          }catch (const std::exception & ex) {
-            RCLCPP_ERROR(get_logger(), "Error while sending data: %s", ex.what());
-            reopenUpPort();
-          }
+          //   std::vector<uint8_t> rc_data = toVector(rc_packet);
+          //   std::lock_guard<std::mutex> lockf(transmit_mutex);
+          //   up_serial_driver_->port()->send(rc_data);
+          // }catch (const std::exception & ex) {
+          //   RCLCPP_ERROR(get_logger(), "Error while sending data: %s", ex.what());
+          //   reopenUpPort();
+          // }
 
 
           // LOG [Receive] aim_xyz
-          RCLCPP_INFO(get_logger(), "[Receive] aim_x %f!", packet.aim_x);
-          RCLCPP_INFO(get_logger(), "[Receive] aim_y %f!", packet.aim_y);
-          RCLCPP_INFO(get_logger(), "[Receive] aim_z %f!", packet.aim_z);
+          // RCLCPP_INFO(get_logger(), "[Receive] aim_x %f!", packet.aim_x);
+          // RCLCPP_INFO(get_logger(), "[Receive] aim_y %f!", packet.aim_y);
+          // RCLCPP_INFO(get_logger(), "[Receive] aim_z %f!", packet.aim_z);
           
-          // LOG [Receive] [Receive] rpy
-          RCLCPP_INFO(get_logger(), "[Receive] roll %f!", packet.roll);
-          RCLCPP_INFO(get_logger(), "[Receive] pitch %f!", packet.pitch);
-          RCLCPP_INFO(get_logger(), "[Receive] yaw %f!", packet.yaw);
+          // // LOG [Receive] [Receive] rpy
+          // RCLCPP_INFO(get_logger(), "[Receive] roll %f!", packet.roll);
+          // RCLCPP_INFO(get_logger(), "[Receive] pitch %f!", packet.pitch);
+          // RCLCPP_INFO(get_logger(), "[Receive] yaw %f!", packet.yaw);
 
-          RCLCPP_INFO(get_logger(), "----------------------------");
+          // RCLCPP_INFO(get_logger(), "----------------------------");
 
           if (!initial_set_param_ || packet.detect_color != previous_receive_color_) {
             setParam(rclcpp::Parameter("detect_color", packet.detect_color));
@@ -339,16 +342,16 @@ void RMSerialDriver::sendNavData(const geometry_msgs::msg::Twist msg)
   // }
 }
 
-void RMSerialDriver::sendRCData(const rm_decision_interfaces::msg::TestMsg msg)
+void RMSerialDriver::sendRCData()
 {
   // while (rclcpp::ok()) {
     try {
       RCSendPacket packet;
 
-      packet.linear_vx = msg.linear_vx;
-      packet.linear_vy = msg.linear_vy;
-      packet.linear_vw = msg.linear_vw;
-      packet.mode = msg.mode;
+      packet.linear_vx = 0;
+      packet.linear_vy = 0;
+      packet.linear_vw = 0;
+      packet.mode = 1;
 
       ext_crc16::Append_CRC16_Check_Sum(reinterpret_cast<uint8_t *>(&packet), sizeof(packet));
 

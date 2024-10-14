@@ -46,7 +46,7 @@ private:
   void receiveDownData();
 
   void sendNavData(const geometry_msgs::msg::Twist msg);
-  void sendRCData(const rm_decision_interfaces::msg::TestMsg msg);
+  void sendRCData();
   void sendData(auto_aim_interfaces::msg::Target::SharedPtr msg);
 
   void reopenUpPort();
@@ -78,6 +78,7 @@ private:
   rclcpp::Publisher<rm_decision_interfaces::msg::RobotStatus>::SharedPtr robot_status_pub_;
   rclcpp::Publisher<rm_decision_interfaces::msg::GameStatus>::SharedPtr game_status_pub_;
   rclcpp::Publisher<rm_decision_interfaces::msg::TestMsg>::SharedPtr rc_msg_pub_;
+  rclcpp::TimerBase::SharedPtr timer_transmit;
   
   // Receive packet (Referee system)
   rm_decision_interfaces::msg::AllRobotHP all_robot_hp_;
