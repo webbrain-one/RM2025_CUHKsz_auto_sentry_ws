@@ -28,17 +28,23 @@ endif()
 #ament_package()
 
 ament_auto_add_library(${PROJECT_NAME} SHARED
-  src/rm_serial_ext.cpp
+  src/serial_driver.cpp
+  src/rm_serial_ext_up.cpp
+  src/rm_serial_ext_down.cpp
   src/crc.cpp
 )
 
 rclcpp_components_register_node(${PROJECT_NAME}
-  PLUGIN ext_serial_driver::RMSerialDriver
-  EXECUTABLE ${PROJECT_NAME}_node
+  PLUGIN ext_serial_driver::UPSerialDriver
+  EXECUTABLE ${PROJECT_NAME}_up_node
+)
+
+rclcpp_components_register_node(${PROJECT_NAME}
+  PLUGIN ext_serial_driver::DOWNSerialDriver
+  EXECUTABLE ${PROJECT_NAME}_down_node
 )
 
 ament_auto_package(
   INSTALL_TO_SHARE
-  config
   launch
 )

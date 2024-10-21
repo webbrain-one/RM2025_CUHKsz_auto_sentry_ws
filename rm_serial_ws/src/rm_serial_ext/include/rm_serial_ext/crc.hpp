@@ -1,9 +1,12 @@
-#ifndef EXT_SERIAL_DRIVER__CRC_HPP_
-#define EXT_SERIAL_DRIVER__CRC_HPP_
+// Copyright (c) 2022 ChenJun
+// Licensed under the Apache-2.0 License.
+
+#ifndef RM_SERIAL_DRIVER__CRC_HPP_
+#define RM_SERIAL_DRIVER__CRC_HPP_
 
 #include <cstdint>
 
-namespace ext_crc16
+namespace crc16
 {
 /**
   * @brief CRC16 Verify function

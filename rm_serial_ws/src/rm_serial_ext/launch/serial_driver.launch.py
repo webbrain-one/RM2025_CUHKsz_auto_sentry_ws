@@ -1,21 +1,20 @@
-import os
-
-from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch_ros.actions import Node
 
-
 def generate_launch_description():
-    config = os.path.join(
-        get_package_share_directory('rm_serial_ext'), 'config', 'serial_driver.yaml')
-
-    rm_serial_driver_node = Node(
+    rm_serial_up_node = Node(
         package='rm_serial_ext',
-        executable='rm_serial_ext_node',
+        executable='rm_serial_ext_up_node',
         namespace='',
         output='screen',
         emulate_tty=True,
-        parameters=[config],
+    )
+    rm_serial_down_node = Node(
+        package='rm_serial_ext',
+        executable='rm_serial_ext_down_node',
+        namespace='',
+        output='screen',
+        emulate_tty=True,
     )
 
-    return LaunchDescription([rm_serial_driver_node])
+    return LaunchDescription([rm_serial_up_node, rm_serial_down_node])
