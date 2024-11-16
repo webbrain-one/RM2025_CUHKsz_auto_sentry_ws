@@ -25,9 +25,6 @@
 #include "auto_aim_interfaces/msg/target.hpp"
 #include "auto_aim_interfaces/msg/tracker_info.hpp"
 
-// eigen, for computing acceleration
-#include <eigen3/Eigen/Dense>
-
 namespace rm_auto_aim
 {
 using tf2_filter = tf2_ros::MessageFilter<auto_aim_interfaces::msg::Armors>;
@@ -76,10 +73,6 @@ private:
   visualization_msgs::msg::Marker angular_v_marker_;
   visualization_msgs::msg::Marker armor_marker_;
   rclcpp::Publisher<visualization_msgs::msg::MarkerArray>::SharedPtr marker_pub_;
-
-  // Accelerated Motion's EKF
-  Eigen::VectorXd prev_state;
-
 };
 
 }  // namespace rm_auto_aim

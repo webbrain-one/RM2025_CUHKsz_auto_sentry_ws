@@ -3,7 +3,6 @@
 #ifndef ARMOR_PROCESSOR__KALMAN_FILTER_HPP_
 #define ARMOR_PROCESSOR__KALMAN_FILTER_HPP_
 
-// # include <Eigen/Dense>
 #include <eigen3/Eigen/Dense>
 #include <functional>
 
@@ -21,7 +20,9 @@ public:
 
   explicit ExtendedKalmanFilter(
     const VecVecFunc & f, const VecVecFunc & h, const VecMatFunc & j_f, const VecMatFunc & j_h,
-    const VoidMatFunc & u_q, const VecMatFunc & u_r, const Eigen::MatrixXd & P0);
+    const VoidMatFunc & u_q, const VecMatFunc & u_r, const Eigen::MatrixXd & P0,
+    const Eigen::VectorXd & z_p, double dt_
+    );
 
   // Set the initial state
   void setState(const Eigen::VectorXd & x0);
@@ -32,6 +33,9 @@ public:
   // Update the estimated state based on measurement
   Eigen::MatrixXd update(const Eigen::VectorXd & z);
 
+  // Compute acceleration with previous target_state and current target_state
+  void update_accel (const Eigen::VectorXd & z);
+
 private:
   // Process nonlinear vector function
   VecVecFunc f;
@@ -41,6 +45,8 @@ private:
   VecMatFunc jacobian_f;
   Eigen::MatrixXd F;
   // Jacobian of h()
+
+  // to modify
   VecMatFunc jacobian_h;
   Eigen::MatrixXd H;
   // Process noise covariance matrix
@@ -68,6 +74,19 @@ private:
   Eigen::VectorXd x_pri;
   // Posteriori state
   Eigen::VectorXd x_post;
+
+
+  // Uniform Acceleration Motion
+
+  // previous measurement
+  Eigen::VectorXd z_prev;
+  // acceleration
+  Eigen::VectorXd a;
+
+  double ekf_dt;
+
+  
+
 };
 
 }  // namespace rm_auto_aim
