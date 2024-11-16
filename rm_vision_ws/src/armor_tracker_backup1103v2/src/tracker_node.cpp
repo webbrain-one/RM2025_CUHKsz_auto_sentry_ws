@@ -22,61 +22,44 @@ ArmorTrackerNode::ArmorTrackerNode(const rclcpp::NodeOptions & options)
   tracker_->tracking_thres = this->declare_parameter("tracker.tracking_thres", 5);
   lost_time_thres_ = this->declare_parameter("tracker.lost_time_thres", 0.3);
 
-  // For computing acceleration, need to store the previous state.
-
-  this->prev_state = Eigen::VectorXd::Zero(9);
-
-  // compute the accleration with previous and current state
-  
-  auto computeAcc = [this](const Eigen::VectorXd & new_x) {
-    Eigen::VectorXd acc = (new_x - this->prev_state) / this->dt_;
-    return acc;
-  };
-
   // EKF
   // xa = x_armor, xc = x_robot_center
   // state: xc, v_xc, yc, v_yc, za, v_za, yaw, v_yaw, r
   // measurement: xa, ya, za, yaw
   // f - Process function
 
-  // previous version (uniform motion)
-  // auto f = [this](const Eigen::VectorXd & x) {
-  //   Eigen::VectorXd x_new = x;
-  //   x_new(0) += x(1) * dt_;
-  //   x_new(2) += x(3) * dt_;
-  //   x_new(4) += x(5) * dt_;
-  //   x_new(6) += x(7) * dt_;
-  //   return x_new;
-  // };
-
-  // modifeid version (accelerated motion)
   auto f = [this](const Eigen::VectorXd & x) {
     Eigen::VectorXd x_new = x;
-    Eigen::VectorXd acc = computeAcc(x);
-    x_new(0) += x(1) * dt_ + 0.5 * acc(0) * pow(dt_, 2);
-    x_new(2) += x(3) * dt_ + 0.5 * acc(2) * pow(dt_, 2);
-    x_new(4) += x(5) * dt_ + 0.5 * acc(4) * pow(dt_, 2);
-    x_new(6) += x(7) * dt_ + 0.5 * acc(6) * pow(dt_, 2);
-    x_prev = x_new;
+    double dt_ = this->ekf_dt;
+    x_new(0) += x(1) * dt_ + 1/2 * x(9) * dt_ * dt_;
+    x_new(2) += x(3) * dt_ + 1/2 * x(10) * dt_ * dt_;
+    x_new(4) += x(5) * dt_ + 1/2 * x(11) * dt_ * dt_;
+    x_new(6) += x(7) * dt_ + 1/2 * x(12) * dt_ * dt_;
     return x_new;
   };
   // J_f - Jacobian of process function
-  // This should be udpated for the accelerated f.
   auto j_f = [this](const Eigen::VectorXd &) {
-    Eigen::MatrixXd f(9, 9);
+    Eigen::MatrixXd f(13, 13);
+    double dt_ = this->ekf_dt;
     // clang-format off
-    f <<  1,   dt_, 0,   0,   0,   0,   0,   0,   0,
-          0,   1,   0,   0,   0,   0,   0,   0,   0,
-          0,   0,   1,   dt_, 0,   0,   0,   0,   0, 
-          0,   0,   0,   1,   0,   0,   0,   0,   0,
-          0,   0,   0,   0,   1,   dt_, 0,   0,   0,
-          0,   0,   0,   0,   0,   1,   0,   0,   0,
-          0,   0,   0,   0,   0,   0,   1,   dt_, 0,
-          0,   0,   0,   0,   0,   0,   0,   1,   0,
-          0,   0,   0,   0,   0,   0,   0,   0,   1;
+    f <<  1,   dt_, 0,   0,   0,   0,   0,   0,   0,   0.5*dt_*dt_,   0,   0,   0,
+          0,   1,   0,   0,   0,   0,   0,   0,   0,   dt_, 0,   0,   0,
+          0,   0,   1,   dt_, 0,   0,   0,   0,   0,   0,   0.5*dt_*dt_,   0,   0,
+          0,   0,   0,   1,   0,   0,   0,   0,   0,   0,   dt_, 0,   0,
+          0,   0,   0,   0,   1,   dt_, 0,   0,   0,   0,   0,   0.5*dt_*dt_,   0,
+          0,   0,   0,   0,   0,   1,   0,   0,   0,   0,   0,   dt_, 0,
+          0,   0,   0,   0,   0,   0,   1,   dt_, 0,   0,   0,   0,   0.5*dt_*dt_,
+          0,   0,   0,   0,   0,   0,   0,   1,   0,   0,   0,   0,   dt_,
+          0,   0,   0,   0,   0,   0,   0,   0,   1,   0,   0,   0,   0,
+          0,   0,   0,   0,   0,   0,   0,   0,   0,   1,   0,   0,   0,
+          0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   1,   0,   0,
+          0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   1,   0,
+          0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   1;
     // clang-format on
     return f;
   };
+
+  // TODO: how to modify this?
   // h - Observation function
   auto h = [](const Eigen::VectorXd & x) {
     Eigen::VectorXd z(4);
@@ -88,31 +71,65 @@ ArmorTrackerNode::ArmorTrackerNode(const rclcpp::NodeOptions & options)
     return z;
   };
   // J_h - Jacobian of observation function
+
+ // TODO : 临时写一个版本，至少让维度对上。以后再优化。
+  // TODO : modify this for uniform acceleration
   auto j_h = [](const Eigen::VectorXd & x) {
-    Eigen::MatrixXd h(4, 9);
+    
+    Eigen::MatrixXd h(4, 13);
     double yaw = x(6), r = x(8);
+    
     // clang-format off
-    //    xc   v_xc yc   v_yc za   v_za yaw         v_yaw r
-    h <<  1,   0,   0,   0,   0,   0,   r*sin(yaw), 0,   -cos(yaw),
-          0,   0,   1,   0,   0,   0,   -r*cos(yaw),0,   -sin(yaw),
-          0,   0,   0,   0,   1,   0,   0,          0,   0,
-          0,   0,   0,   0,   0,   0,   1,          0,   0;
+    // Uniform Velocity
+    // //    xc   v_xc yc   v_yc za   v_za yaw         v_yaw r
+    // h <<  1,   0,   0,   0,   0,   0,   r*sin(yaw), 0,   -cos(yaw),
+    //       0,   0,   1,   0,   0,   0,   -r*cos(yaw),0,   -sin(yaw),
+    //       0,   0,   0,   0,   1,   0,   0,          0,   0,
+    //       0,   0,   0,   0,   0,   0,   1,          0,   0;
+    
+    // Uniform Acceleration, Temporary Version 1
+        //    xc   v_xc yc   v_yc za   v_za yaw         v_yaw r
+    h <<  1,   0,   0,   0,   0,   0,   r*sin(yaw), 0,   -cos(yaw),0,   0,   0,   0,
+          0,   0,   1,   0,   0,   0,   -r*cos(yaw),0,   -sin(yaw),0,   0,   0,   0,
+          0,   0,   0,   0,   1,   0,   0,          0,   0,  0,   0,   0,   0,
+          0,   0,   0,   0,   0,   0,   1,          0,   0,  0,   0,   0,   0;
+    
     // clang-format on
     return h;
   };
+
+    // TODO : 临时写一个版本，至少让维度对上。以后再优化。
+    // TODO : modify this for uniform acceleration
+
+
   // update_Q - process noise covariance matrix
   s2qxyz_ = declare_parameter("ekf.sigma2_q_xyz", 20.0);
   s2qyaw_ = declare_parameter("ekf.sigma2_q_yaw", 100.0);
   s2qr_ = declare_parameter("ekf.sigma2_q_r", 800.0);
   auto u_q = [this]() {
-    Eigen::MatrixXd q(9, 9);
+    Eigen::MatrixXd q(13, 13);
     double t = dt_, x = s2qxyz_, y = s2qyaw_, r = s2qr_;
     double q_x_x = pow(t, 4) / 4 * x, q_x_vx = pow(t, 3) / 2 * x, q_vx_vx = pow(t, 2) * x;
     double q_y_y = pow(t, 4) / 4 * y, q_y_vy = pow(t, 3) / 2 * x, q_vy_vy = pow(t, 2) * y;
     double q_r = pow(t, 4) / 4 * r;
     // clang-format off
+
+    // Uniform Velocity
     //    xc      v_xc    yc      v_yc    za      v_za    yaw     v_yaw   r
-    q <<  q_x_x,  q_x_vx, 0,      0,      0,      0,      0,      0,      0,
+    // q <<  q_x_x,  q_x_vx, 0,      0,      0,      0,      0,      0,      0,
+    //       q_x_vx, q_vx_vx,0,      0,      0,      0,      0,      0,      0,
+    //       0,      0,      q_x_x,  q_x_vx, 0,      0,      0,      0,      0,
+    //       0,      0,      q_x_vx, q_vx_vx,0,      0,      0,      0,      0,
+    //       0,      0,      0,      0,      q_x_x,  q_x_vx, 0,      0,      0,
+    //       0,      0,      0,      0,      q_x_vx, q_vx_vx,0,      0,      0,
+    //       0,      0,      0,      0,      0,      0,      q_y_y,  q_y_vy, 0,
+    //       0,      0,      0,      0,      0,      0,      q_y_vy, q_vy_vy,0,
+    //       0,      0,      0,      0,      0,      0,      0,      0,      q_r;
+    // clang-format on
+
+    // Uniform Accleration, Temporary Version 1, zeros being placeholders
+    //    xc      v_xc    yc      v_yc    za      v_za    yaw     v_yaw   r
+       q <<  q_x_x,  q_x_vx, 0,      0,      0,      0,      0,      0,      0,
           q_x_vx, q_vx_vx,0,      0,      0,      0,      0,      0,      0,
           0,      0,      q_x_x,  q_x_vx, 0,      0,      0,      0,      0,
           0,      0,      q_x_vx, q_vx_vx,0,      0,      0,      0,      0,
@@ -120,10 +137,15 @@ ArmorTrackerNode::ArmorTrackerNode(const rclcpp::NodeOptions & options)
           0,      0,      0,      0,      q_x_vx, q_vx_vx,0,      0,      0,
           0,      0,      0,      0,      0,      0,      q_y_y,  q_y_vy, 0,
           0,      0,      0,      0,      0,      0,      q_y_vy, q_vy_vy,0,
-          0,      0,      0,      0,      0,      0,      0,      0,      q_r;
-    // clang-format on
+          0,      0,      0,      0,      0,      0,      0,      0,      q_r,
+          0,      0,      0,      0,      0,      0,      0,      0,      0,    
+          0,      0,      0,      0,      0,      0,      0,      0,      0,
+          0,      0,      0,      0,      0,      0,      0,      0,      0,
+          0,      0,      0,      0,      0,      0,      0,      0,      0;
     return q;
   };
+
+
   // update_R - measurement noise covariance matrix
   r_xyz_factor = declare_parameter("ekf.r_xyz_factor", 0.05);
   r_yaw = declare_parameter("ekf.r_yaw", 0.02);
@@ -133,10 +155,16 @@ ArmorTrackerNode::ArmorTrackerNode(const rclcpp::NodeOptions & options)
     r.diagonal() << abs(x * z[0]), abs(x * z[1]), abs(x * z[2]), r_yaw;
     return r;
   };
+
   // P - error estimate covariance matrix
-  Eigen::DiagonalMatrix<double, 9> p0;
+  Eigen::DiagonalMatrix<double, 13> p0;
   p0.setIdentity();
-  tracker_->ekf = ExtendedKalmanFilter{f, h, j_f, j_h, u_q, u_r, p0};
+
+  // z_p - previous measurement
+  Eigen::VectorXd z_p = Eigen::VectorXd::Zero(9);
+  z_p(8) = 0.26; // r
+
+  tracker_->ekf = ExtendedKalmanFilter{f, h, j_f, j_h, u_q, u_r, p0,dt_};
 
   // Reset tracker service
   using std::placeholders::_1;
@@ -243,7 +271,6 @@ void ArmorTrackerNode::armorsCallback(const auto_aim_interfaces::msg::Armors::Sh
   // Update tracker
   if (tracker_->tracker_state == Tracker::LOST) {
     tracker_->init(armors_msg);
-    this->prev_state = Egien::VectorXd::Zero(9);
     target_msg.tracking = false;
   } else {
     dt_ = (time - last_time_).seconds();
