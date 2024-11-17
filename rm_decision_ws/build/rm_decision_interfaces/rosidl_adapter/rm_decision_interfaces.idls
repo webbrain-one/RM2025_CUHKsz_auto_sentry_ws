@@ -1,6 +1,0 @@
-/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces/rosidl_adapter/rm_decision_interfaces:msg/AllRobotHP.idl
-/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces/rosidl_adapter/rm_decision_interfaces:msg/RobotStatus.idl
-/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces/rosidl_adapter/rm_decision_interfaces:msg/FriendLocation.idl
-/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces/rosidl_adapter/rm_decision_interfaces:msg/GameStatus.idl
-/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces/rosidl_adapter/rm_decision_interfaces:msg/RFID.idl
-/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces/rosidl_adapter/rm_decision_interfaces:msg/RobotControl.idl
