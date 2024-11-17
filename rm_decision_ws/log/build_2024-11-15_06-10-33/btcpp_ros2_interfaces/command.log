@@ -1,0 +1,1 @@
+Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/btcpp_ros2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/BehaviorTree.ROS2/btcpp_ros2_interfaces -DCMAKE_INSTALL_PREFIX=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces

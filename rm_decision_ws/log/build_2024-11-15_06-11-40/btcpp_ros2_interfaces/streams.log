@@ -1,0 +1,72 @@
+[0.010s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/btcpp_ros2_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/btcpp_ros2_interfaces -- -j8 -l8
+[0.037s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.045s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.048s] [  4%] Built target ament_cmake_python_copy_btcpp_ros2_interfaces
+[0.217s] running egg_info
+[0.218s] creating btcpp_ros2_interfaces.egg-info
+[0.218s] writing btcpp_ros2_interfaces.egg-info/PKG-INFO
+[0.218s] writing dependency_links to btcpp_ros2_interfaces.egg-info/dependency_links.txt
+[0.218s] writing top-level names to btcpp_ros2_interfaces.egg-info/top_level.txt
+[0.218s] writing manifest file 'btcpp_ros2_interfaces.egg-info/SOURCES.txt'
+[0.220s] reading manifest file 'btcpp_ros2_interfaces.egg-info/SOURCES.txt'
+[0.220s] writing manifest file 'btcpp_ros2_interfaces.egg-info/SOURCES.txt'
+[0.237s] [  4%] Built target ament_cmake_python_build_btcpp_ros2_interfaces_egg
+[0.596s] [  4%] Built target btcpp_ros2_interfaces__cpp
+[0.598s] [  6%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/btcpp_ros2_interfaces/msg/detail/node_status__functions.c.o[0m
+[0.598s] [  8%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/btcpp_ros2_interfaces/action/detail/sleep__functions.c.o[0m
+[0.598s] [ 10%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_generator_c.dir/rosidl_generator_c/btcpp_ros2_interfaces/action/detail/execute_tree__functions.c.o[0m
+[0.603s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.604s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.604s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.727s] [ 19%] [32m[1mLinking C shared library libbtcpp_ros2_interfaces__rosidl_generator_c.so[0m
+[0.760s] [ 19%] Built target btcpp_ros2_interfaces__rosidl_generator_c
+[0.768s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[0.769s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[0.770s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[0.994s] [ 27%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/btcpp_ros2_interfaces/msg/node_status__type_support.cpp.o[0m
+[0.994s] [ 29%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/btcpp_ros2_interfaces/action/execute_tree__type_support.cpp.o[0m
+[0.995s] [ 31%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/btcpp_ros2_interfaces/action/sleep__type_support.cpp.o[0m
+[1.144s] [ 34%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/btcpp_ros2_interfaces/msg/detail/node_status__type_support.cpp.o[0m
+[1.245s] [ 36%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/btcpp_ros2_interfaces/action/detail/execute_tree__type_support.cpp.o[0m
+[1.325s] [ 38%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/btcpp_ros2_interfaces/msg/detail/dds_fastrtps/node_status__type_support.cpp.o[0m
+[1.342s] [ 40%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/btcpp_ros2_interfaces/msg/node_status__type_support.cpp.o[0m
+[1.373s] [ 42%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/btcpp_ros2_interfaces/action/execute_tree__type_support.cpp.o[0m
+[1.406s] [ 44%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/btcpp_ros2_interfaces/action/detail/dds_fastrtps/execute_tree__type_support.cpp.o[0m
+[1.420s] [ 46%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/btcpp_ros2_interfaces/action/sleep__type_support.cpp.o[0m
+[1.443s] [ 48%] [32m[1mLinking CXX shared library libbtcpp_ros2_interfaces__rosidl_typesupport_cpp.so[0m
+[1.466s] [ 51%] [32m[1mLinking CXX shared library libbtcpp_ros2_interfaces__rosidl_typesupport_c.so[0m
+[1.487s] [ 51%] Built target btcpp_ros2_interfaces__rosidl_typesupport_cpp
+[1.499s] [ 53%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/btcpp_ros2_interfaces/action/detail/dds_fastrtps/sleep__type_support.cpp.o[0m
+[1.506s] [ 55%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/btcpp_ros2_interfaces/action/detail/sleep__type_support.cpp.o[0m
+[1.514s] [ 55%] Built target btcpp_ros2_interfaces__rosidl_typesupport_c
+[1.548s] [ 57%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/btcpp_ros2_interfaces/msg/detail/node_status__type_support_c.cpp.o[0m
+[1.558s] [ 59%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/btcpp_ros2_interfaces/action/detail/execute_tree__type_support_c.cpp.o[0m
+[1.585s] [ 61%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/btcpp_ros2_interfaces/msg/detail/node_status__type_support.c.o[0m
+[1.617s] [ 63%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/btcpp_ros2_interfaces/action/detail/execute_tree__type_support.c.o[0m
+[1.714s] [ 65%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/btcpp_ros2_interfaces/action/detail/sleep__type_support.c.o[0m
+[1.720s] [ 68%] [32mBuilding CXX object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/btcpp_ros2_interfaces/action/detail/sleep__type_support_c.cpp.o[0m
+[1.767s] [ 70%] [32m[1mLinking C shared library libbtcpp_ros2_interfaces__rosidl_typesupport_introspection_c.so[0m
+[1.800s] [ 70%] Built target btcpp_ros2_interfaces__rosidl_typesupport_introspection_c
+[2.035s] [ 72%] [32m[1mLinking CXX shared library libbtcpp_ros2_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.047s] [ 74%] [32m[1mLinking CXX shared library libbtcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.062s] [ 76%] [32m[1mLinking CXX shared library libbtcpp_ros2_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.085s] [ 76%] Built target btcpp_ros2_interfaces__rosidl_typesupport_introspection_cpp
+[2.097s] [ 76%] Built target btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c
+[2.112s] [ 76%] Built target btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.123s] [ 76%] Built target btcpp_ros2_interfaces
+[2.135s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.960s] [ 78%] Built target btcpp_ros2_interfaces__py
+[2.972s] [ 80%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/btcpp_ros2_interfaces/msg/_node_status_s.c.o[0m
+[2.972s] [ 82%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/btcpp_ros2_interfaces/action/_sleep_s.c.o[0m
+[2.973s] [ 85%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_generator_py.dir/rosidl_generator_py/btcpp_ros2_interfaces/action/_execute_tree_s.c.o[0m
+[3.085s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/btcpp_ros2_interfaces/libbtcpp_ros2_interfaces__rosidl_generator_py.so[0m
+[3.112s] [ 87%] Built target btcpp_ros2_interfaces__rosidl_generator_py
+[3.124s] [ 93%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/btcpp_ros2_interfaces/_btcpp_ros2_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.124s] [ 93%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/btcpp_ros2_interfaces/_btcpp_ros2_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.124s] [ 93%] [32mBuilding C object CMakeFiles/btcpp_ros2_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/btcpp_ros2_interfaces/_btcpp_ros2_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.215s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/btcpp_ros2_interfaces/btcpp_ros2_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.216s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/btcpp_ros2_interfaces/btcpp_ros2_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.224s] [100%] [32m[1mLinking C shared library rosidl_generator_py/btcpp_ros2_interfaces/btcpp_ros2_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.242s] [100%] Built target btcpp_ros2_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.242s] [100%] Built target btcpp_ros2_interfaces__rosidl_typesupport_c__pyext
+[3.250s] [100%] Built target btcpp_ros2_interfaces__rosidl_typesupport_fastrtps_c__pyext

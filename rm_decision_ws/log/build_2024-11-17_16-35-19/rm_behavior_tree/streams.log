@@ -1,0 +1,50 @@
+[0.012s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': AMENT_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree -DCMAKE_INSTALL_PREFIX=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree
+[0.050s] -- The C compiler identification is GNU 11.4.0
+[0.087s] -- The CXX compiler identification is GNU 11.4.0
+[0.092s] -- Detecting C compiler ABI info
+[0.137s] -- Detecting C compiler ABI info - done
+[0.147s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.147s] -- Detecting C compile features
+[0.147s] -- Detecting C compile features - done
+[0.150s] -- Detecting CXX compiler ABI info
+[0.209s] -- Detecting CXX compiler ABI info - done
+[0.217s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.218s] -- Detecting CXX compile features
+[0.218s] -- Detecting CXX compile features - done
+[0.222s] -- Found ament_cmake_auto: 1.3.10 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.338s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.502s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.505s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.510s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.518s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.528s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.559s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.561s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.619s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.637s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.664s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.670s] -- Looking for pthread.h
+[0.716s] -- Looking for pthread.h - found
+[0.716s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.765s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.766s] -- Found Threads: TRUE  
+[0.865s] -- Found parameter_traits: 0.3.8 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.877s] -- Found rclcpp_lifecycle: 16.0.10 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.208s] -- Configuring done
+[1.342s] -- Generating done
+[1.356s] -- Build files have been written to: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree
+[1.390s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '0': AMENT_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree -DCMAKE_INSTALL_PREFIX=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree
+[1.390s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': AMENT_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8
+[1.466s] [  3%] [32mBuilding CXX object CMakeFiles/rate_controller.dir/plugins/decorator/rate_controller.cpp.o[0m
+[1.471s] [  7%] [32mBuilding CXX object CMakeFiles/rm_behavior_tree.dir/src/rm_behavior_tree.cpp.o[0m
+[1.481s] [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/decorator/rate_controller.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krm_behavior_tree/include/plugins/decorator/rate_controller.hpp: No such file or directory
+[1.482s]     1 | #include [01;31m[K"rm_behavior_tree/include/plugins/decorator/rate_controller.hpp"[m[K
+[1.482s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.483s] compilation terminated.
+[1.484s] gmake[2]: *** [CMakeFiles/rate_controller.dir/build.make:76: CMakeFiles/rate_controller.dir/plugins/decorator/rate_controller.cpp.o] Error 1
+[1.484s] gmake[1]: *** [CMakeFiles/Makefile2:187: CMakeFiles/rate_controller.dir/all] Error 2
+[1.485s] gmake[1]: *** Waiting for unfinished jobs....
+[7.568s] [ 11%] [32m[1mLinking CXX executable rm_behavior_tree[0m
+[7.817s] [ 11%] Built target rm_behavior_tree
+[7.817s] gmake: *** [Makefile:146: all] Error 2
+[7.823s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '2': AMENT_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8

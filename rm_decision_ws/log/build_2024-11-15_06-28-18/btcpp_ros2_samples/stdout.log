@@ -1,0 +1,8 @@
+[ 16%] Built target bool_server
+[ 27%] Built target sleep_server
+[ 44%] Built target sleep_client
+[ 50%] Built target sample_bt_executor
+[ 61%] Built target sleep_plugin
+[ 77%] Built target bool_client
+[ 88%] Built target subscriber_test
+[100%] Built target sleep_client_dyn

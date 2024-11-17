@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target sleep_plugin[0m
+[35m[1mConsolidate compiler generated dependencies of target sleep_server[0m
+[35m[1mConsolidate compiler generated dependencies of target sample_bt_executor[0m
+[35m[1mConsolidate compiler generated dependencies of target sleep_client[0m
+[35m[1mConsolidate compiler generated dependencies of target subscriber_test[0m
+[35m[1mConsolidate compiler generated dependencies of target bool_client[0m
+[35m[1mConsolidate compiler generated dependencies of target bool_server[0m
+[ 11%] Built target sleep_server
+[ 22%] Built target sleep_plugin
+[ 33%] Built target bool_server
+[ 44%] Built target sample_bt_executor
+[ 61%] Built target sleep_client
+[ 77%] Built target bool_client
+[35m[1mConsolidate compiler generated dependencies of target sleep_client_dyn[0m
+[ 88%] Built target subscriber_test
+[100%] Built target sleep_client_dyn

@@ -1,0 +1,4 @@
+[  3%] [32mBuilding CXX object CMakeFiles/rate_controller.dir/plugins/decorator/rate_controller.cpp.o[0m
+[  7%] [32mBuilding CXX object CMakeFiles/rm_behavior_tree.dir/src/rm_behavior_tree.cpp.o[0m
+[ 11%] [32m[1mLinking CXX executable rm_behavior_tree[0m
+[ 11%] Built target rm_behavior_tree
