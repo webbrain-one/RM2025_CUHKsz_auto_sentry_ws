@@ -41,7 +41,7 @@ public:
     BT::NodeStatus onFailure(BT::ActionNodeErrorCode error) override;
 
 private:
-    std::string team_color_;
+    bool team_color_;
 };
 
 } // namespace rm_behavior_tree

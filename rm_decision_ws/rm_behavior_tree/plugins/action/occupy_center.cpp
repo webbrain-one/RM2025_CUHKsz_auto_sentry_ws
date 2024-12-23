@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/action/occupy_center.hpp"
+#include "plugins/action/occupy_center.hpp"
 
 namespace rm_behavior_tree
 {
@@ -74,6 +74,13 @@ BT::NodeStatus OccupyCenter::onFeedback(
     // 输出反馈信息，显示距离剩余
     if (feedback) {
         RCLCPP_INFO(node_->get_logger(), "Distance remaining to retreat target: %.2f", feedback->distance_remaining);
+
+        const double distance_threshold = 1.0;
+        // Return SUCCESS if robot is within threshold distance
+        if (feedback->distance_remaining <= distance_threshold) {
+            RCLCPP_INFO(node_->get_logger(), "Achieve center");
+            return BT::NodeStatus::SUCCESS;
+        }
     }
     return BT::NodeStatus::RUNNING;
 }
@@ -86,8 +93,5 @@ BT::NodeStatus OccupyCenter::onFailure(BT::ActionNodeErrorCode error)
 
 } // namespace rm_behavior_tree
 
-#include "behaviortree_cpp/bt_factory.h"
-BT_REGISTER_NODES(factory)
-{
-    factory.registerNodeType<rm_behavior_tree::OccupyCenter>("OccupyCenter");
-}
+#include "behaviortree_ros2/plugins.hpp"
+CreateRosNodePlugin(rm_behavior_tree::OccupyCenter, "OccupyCenter");

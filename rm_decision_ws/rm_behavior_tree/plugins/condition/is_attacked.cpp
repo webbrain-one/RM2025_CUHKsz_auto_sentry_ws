@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/condition/is_attacked.hpp"
+#include "plugins/condition/is_attacked.hpp"
 
 namespace rm_behavior_tree
 {

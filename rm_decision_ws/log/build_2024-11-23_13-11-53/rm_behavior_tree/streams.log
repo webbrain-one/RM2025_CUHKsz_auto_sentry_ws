@@ -1,0 +1,83 @@
+[0.009s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8
+[0.039s] [35m[1mConsolidate compiler generated dependencies of target rm_behavior_tree[0m
+[0.047s] [  7%] Built target rate_controller
+[0.061s] [ 11%] [32mBuilding CXX object CMakeFiles/rm_behavior_tree.dir/src/rm_behavior_tree.cpp.o[0m
+[0.063s] [ 19%] Built target is_game_time
+[0.078s] [ 26%] Built target is_status_ok
+[0.094s] [ 34%] Built target is_attacked
+[0.110s] [ 42%] Built target is_detect_enemy
+[0.125s] [ 50%] Built target is_center_occupied
+[0.147s] [ 57%] Built target sub_all_robot_hp
+[0.168s] [ 65%] Built target sub_robot_status
+[0.190s] [ 73%] Built target sub_game_status
+[0.211s] [ 80%] Built target sub_armors
+[0.229s] [ 88%] Built target move_around
+[0.248s] [ 96%] Built target robot_control
+[2.914s] [100%] [32m[1mLinking CXX executable rm_behavior_tree[0m
+[3.048s] [100%] Built target rm_behavior_tree
+[3.056s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '0': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8
+[3.093s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree
+[3.098s] -- Install configuration: ""
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/rm_behavior_tree
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition/is_friend_ok.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition/is_attacked.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition/is_game_time.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition/is_status_ok.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition/is_detect_enemy.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/condition/is_center_occupied.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/decorator
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/decorator/rate_controller.hpp
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action
+[3.099s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/sub_robot_status.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/sub_all_robot_hp.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/retreat.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/move_around.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/robot_control.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/sub_game_status.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/sub_armors.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/attack.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/include/plugins/action/occupy_center.hpp
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/environment/library_path.sh
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/environment/library_path.dsv
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/librate_controller.so
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libis_game_time.so
+[3.100s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libis_status_ok.so
+[3.101s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libis_attacked.so
+[3.101s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libis_detect_enemy.so
+[3.102s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libis_center_occupied.so
+[3.103s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libsub_all_robot_hp.so
+[3.104s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libsub_robot_status.so
+[3.104s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libsub_game_status.so
+[3.105s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libsub_armors.so
+[3.105s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/libmove_around.so
+[3.106s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/librobot_control.so
+[3.106s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/rm_behavior_tree/rm_behavior_tree
+[3.107s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib/rm_behavior_tree/rm_behavior_tree" to ""
+[3.107s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/launch
+[3.107s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/launch/rm_behavior_tree.launch.py
+[3.107s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/config
+[3.107s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/config/Project.btproj
+[3.107s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/config/default.xml
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/config/untitled_1.xml
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/ament_index/resource_index/package_run_dependencies/rm_behavior_tree
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/ament_index/resource_index/parent_prefix_path/rm_behavior_tree
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/environment/ament_prefix_path.sh
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/environment/ament_prefix_path.dsv
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/environment/path.sh
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/environment/path.dsv
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/local_setup.bash
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/local_setup.sh
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/local_setup.zsh
+[3.108s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/local_setup.dsv
+[3.109s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/package.dsv
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/ament_index/resource_index/packages/rm_behavior_tree
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/cmake/ament_cmake_export_libraries-extras.cmake
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/cmake/rm_behavior_treeConfig.cmake
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/cmake/rm_behavior_treeConfig-version.cmake
+[3.109s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/share/rm_behavior_tree/package.xml
+[3.111s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '0': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree

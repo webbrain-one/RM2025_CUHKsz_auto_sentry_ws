@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/condition/is_friend_ok.hpp"
+#include "plugins/condition/is_friend_ok.hpp"
 
 namespace rm_behavior_tree
 {

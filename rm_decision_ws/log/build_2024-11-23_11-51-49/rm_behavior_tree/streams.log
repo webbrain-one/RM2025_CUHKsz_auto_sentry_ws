@@ -1,0 +1,23 @@
+[0.009s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8
+[0.048s] [  7%] Built target rate_controller
+[0.048s] [ 15%] Built target rm_behavior_tree
+[0.064s] [ 23%] Built target is_game_time
+[0.079s] [ 30%] Built target is_status_ok
+[0.098s] [ 38%] Built target is_attacked
+[0.116s] [ 46%] Built target is_detect_enemy
+[0.136s] [ 53%] Built target retreat
+[0.159s] [ 61%] Built target sub_all_robot_hp
+[0.179s] [ 69%] Built target sub_robot_status
+[0.205s] [ 76%] Built target sub_game_status
+[0.224s] [ 84%] Built target sub_armors
+[0.232s] [35m[1mConsolidate compiler generated dependencies of target move_around[0m
+[0.251s] [ 88%] [32mBuilding CXX object CMakeFiles/move_around.dir/plugins/action/move_around.cpp.o[0m
+[0.411s] In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[0.412s] [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:11:10:[m[K [01;31m[Kfatal error: [m[Krm_decision_interfaces/msg/RobotStatus.hpp: No such file or directory
+[0.412s]    11 | #include [01;31m[K"rm_decision_interfaces/msg/RobotStatus.hpp"[m[K
+[0.412s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.412s] compilation terminated.
+[0.413s] gmake[2]: *** [CMakeFiles/move_around.dir/build.make:76: CMakeFiles/move_around.dir/plugins/action/move_around.cpp.o] Error 1
+[0.414s] gmake[1]: *** [CMakeFiles/Makefile2:492: CMakeFiles/move_around.dir/all] Error 2
+[0.414s] gmake: *** [Makefile:146: all] Error 2
+[0.415s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '2': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8

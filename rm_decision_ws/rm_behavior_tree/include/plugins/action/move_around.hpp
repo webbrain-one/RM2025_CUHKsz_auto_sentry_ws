@@ -8,6 +8,8 @@
 #include "behaviortree_cpp/action_node.h"
 #include "behaviortree_ros2/bt_topic_pub_node.hpp"
 #include "geometry_msgs/msg/pose_stamped.hpp"
+#include "rm_decision_interfaces/msg/robot_status.hpp"
+
 
 namespace rm_behavior_tree
 {
@@ -26,8 +28,9 @@ public:
   static BT::PortsList providedPorts()
   {
     return {
-      BT::InputPort<int>("expected_nearby_goal_count"), BT::InputPort<float>("expected_dis"),
-      BT::InputPort<geometry_msgs::msg::TransformStamped>("message")};
+      BT::InputPort<rm_decision_interfaces::msg::RobotStatus>("message"),
+      BT::InputPort<int>("expected_nearby_goal_count"), BT::InputPort<float>("expected_dis")};
+
   }
 
   BT::NodeStatus onStart() override;
@@ -37,7 +40,7 @@ public:
   void onHalted() override;
 
   void generatePoints(
-    geometry_msgs::msg::TransformStamped location, double distance,
+    geometry_msgs::msg::PoseStamped location, double distance,
     geometry_msgs::msg::PoseStamped & nearby_random_point);
 
   void setMessage(geometry_msgs::msg::PoseStamped & msg);
@@ -48,7 +51,7 @@ private:
   int goal_count;
   int expected_nearby_goal_count;
   float expected_dis;
-  geometry_msgs::msg::TransformStamped current_location;
+  geometry_msgs::msg::PoseStamped current_location;
   geometry_msgs::msg::PoseStamped nearby_random_point;
   rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr publisher_goal_pose;
 };

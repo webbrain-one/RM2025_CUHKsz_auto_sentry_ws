@@ -1,0 +1,5 @@
+[  3%] [32mBuilding CXX object CMakeFiles/rate_controller.dir/plugins/decorator/rate_controller.cpp.o[0m
+[ 11%] Built target rm_behavior_tree
+[ 15%] [32m[1mLinking CXX shared library librate_controller.so[0m
+[ 15%] Built target rate_controller
+[ 19%] [32mBuilding CXX object CMakeFiles/is_game_time.dir/plugins/condition/is_game_time.cpp.o[0m

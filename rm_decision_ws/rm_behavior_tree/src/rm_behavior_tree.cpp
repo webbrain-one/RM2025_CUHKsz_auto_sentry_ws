@@ -54,10 +54,10 @@ int main(int argc, char ** argv)
     "is_detect_enemy",
     "is_attacked",
     "is_center_occupied",
-    "occupy_center",
+    // "occupy_center",
     "robot_control",
     "move_around",
-    "retreat",
+    // "retreat",
   };
   // clang-format on
   // 注册插件库

@@ -1,0 +1,7 @@
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/condition/is_status_ok.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krm_behavior_tree/plugins/condition/is_status_ok.hpp: No such file or directory
+    1 | #include [01;31m[K"rm_behavior_tree/plugins/condition/is_status_ok.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/is_status_ok.dir/build.make:76: CMakeFiles/is_status_ok.dir/plugins/condition/is_status_ok.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:240: CMakeFiles/is_status_ok.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

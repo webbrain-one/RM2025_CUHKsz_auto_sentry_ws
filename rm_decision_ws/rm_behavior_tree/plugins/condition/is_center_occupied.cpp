@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/condition/is_center_occupied.hpp"
+#include "plugins/condition/is_center_occupied.hpp"
 
 namespace rm_behavior_tree
 {

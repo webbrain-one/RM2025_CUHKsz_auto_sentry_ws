@@ -1,0 +1,14 @@
+[  7%] Built target rate_controller
+[ 15%] Built target rm_behavior_tree
+[ 23%] Built target is_game_time
+[ 30%] Built target is_status_ok
+[ 38%] Built target is_attacked
+[ 46%] Built target is_detect_enemy
+[35m[1mConsolidate compiler generated dependencies of target retreat[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o[0m
+[ 53%] [32m[1mLinking CXX shared library libretreat.so[0m
+[ 53%] Built target retreat
+[ 57%] [32mBuilding CXX object CMakeFiles/sub_all_robot_hp.dir/plugins/action/sub_all_robot_hp.cpp.o[0m
+[ 61%] [32m[1mLinking CXX shared library libsub_all_robot_hp.so[0m
+[ 61%] Built target sub_all_robot_hp
+[ 65%] [32mBuilding CXX object CMakeFiles/sub_robot_status.dir/plugins/action/sub_robot_status.cpp.o[0m

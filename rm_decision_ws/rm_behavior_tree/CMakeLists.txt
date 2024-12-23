@@ -80,11 +80,21 @@ ament_auto_add_library(is_detect_enemy SHARED
 )
 add_target_dependencies(is_detect_enemy)
 
-# Actions
-ament_auto_add_library(retreat SHARED 
-    plugins/action/retreat.cpp
+ament_auto_add_library(is_center_occupied SHARED 
+    plugins/condition/is_center_occupied.cpp
 )
-add_target_dependencies(retreat)
+add_target_dependencies(is_center_occupied)
+
+# Actions
+# ament_auto_add_library(retreat SHARED 
+#     plugins/action/retreat.cpp
+# )
+# add_target_dependencies(retreat)
+
+# ament_auto_add_library(occupy_center SHARED 
+#     plugins/action/occupy_center.cpp
+# )
+# add_target_dependencies(occupy_center)
 
 ament_auto_add_library(sub_all_robot_hp SHARED 
     plugins/action/sub_all_robot_hp.cpp

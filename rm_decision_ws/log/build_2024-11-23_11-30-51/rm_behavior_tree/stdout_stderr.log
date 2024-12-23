@@ -1,0 +1,44 @@
+[  7%] Built target rate_controller
+[ 15%] Built target rm_behavior_tree
+[ 23%] Built target is_game_time
+[ 30%] Built target is_status_ok
+[ 38%] Built target is_attacked
+[ 46%] Built target is_detect_enemy
+[35m[1mConsolidate compiler generated dependencies of target retreat[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o[0m
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:[m[K In member function ‘[01m[Kvirtual bool rm_behavior_tree::RetreatAction::setGoal(BT::RosActionNode<nav2_msgs::action::NavigateToPose>::Goal&)[m[K’:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:32:9:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator![m[K’ (operand type is ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’})
+   32 |     if ([01;31m[K!team_color_[m[K ) {
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:32:9:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Koperator!(bool)[m[K’ (built-in)
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:32:9:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[Kbool[m[K’
+In file included from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/moving_average_statistics/moving_average.hpp:30[m[K,
+                 from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/collector/collector.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/topic_statistics_collector.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/received_message_age.hpp:26[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:26[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/include/behaviortree_ros2/bt_action_node.hpp:20[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/retreat.hpp:4[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rcpputils/rcpputils/thread_safety_annotations.hpp:55:27:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst std::mutex& operator!(const std::mutex&)[m[K’
+   55 | inline const std::mutex & [01;36m[Koperator[m[K!(const std::mutex & a)
+      |                           [01;36m[K^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rcpputils/rcpputils/thread_safety_annotations.hpp:55:56:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[Kconst std::mutex&[m[K’
+   55 | inline const std::mutex & operator!([01;36m[Kconst std::mutex & a[m[K)
+      |                                     [01;36m[K~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:39:16:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K((rm_behavior_tree::RetreatAction*)this)->rm_behavior_tree::RetreatAction::team_color_[m[K’ from ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} to ‘[01m[Kbool[m[K’
+   39 |     } else if ([01;31m[Kteam_color_[m[K) {
+      |                [01;31m[K^~~~~~~~~~~[m[K
+      |                [01;31m[K|[m[K
+      |                [01;31m[Kstd::string {aka std::__cxx11::basic_string<char>}[m[K
+gmake[2]: *** [CMakeFiles/retreat.dir/build.make:76: CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:327: CMakeFiles/retreat.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/action/sub_all_robot_hp.hpp"
+#include "plugins/action/sub_all_robot_hp.hpp"
 
 namespace rm_behavior_tree
 {

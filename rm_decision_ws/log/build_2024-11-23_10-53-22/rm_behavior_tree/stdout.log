@@ -1,0 +1,11 @@
+[  7%] Built target rate_controller
+[ 15%] Built target rm_behavior_tree
+[35m[1mConsolidate compiler generated dependencies of target is_game_time[0m
+[ 23%] Built target is_game_time
+[ 26%] [32mBuilding CXX object CMakeFiles/is_status_ok.dir/plugins/condition/is_status_ok.cpp.o[0m
+[ 30%] [32m[1mLinking CXX shared library libis_status_ok.so[0m
+[ 30%] Built target is_status_ok
+[ 34%] [32mBuilding CXX object CMakeFiles/is_attacked.dir/plugins/condition/is_attacked.cpp.o[0m
+[ 38%] [32m[1mLinking CXX shared library libis_attacked.so[0m
+[ 38%] Built target is_attacked
+[ 42%] [32mBuilding CXX object CMakeFiles/is_detect_enemy.dir/plugins/condition/is_detect_enemy.cpp.o[0m

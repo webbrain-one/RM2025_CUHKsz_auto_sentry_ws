@@ -1,0 +1,8 @@
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Armor.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Armors.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/Target.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugLight.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugLights.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugArmor.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/DebugArmors.idl
+/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/auto_aim_interfaces/rosidl_adapter/auto_aim_interfaces:msg/TrackerInfo.idl

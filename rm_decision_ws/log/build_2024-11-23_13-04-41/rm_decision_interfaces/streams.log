@@ -1,0 +1,364 @@
+[0.010s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_decision_interfaces -DCMAKE_INSTALL_PREFIX=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces
+[0.046s] -- The C compiler identification is GNU 11.4.0
+[0.086s] -- The CXX compiler identification is GNU 11.4.0
+[0.092s] -- Detecting C compiler ABI info
+[0.138s] -- Detecting C compiler ABI info - done
+[0.142s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.143s] -- Detecting C compile features
+[0.143s] -- Detecting C compile features - done
+[0.145s] -- Detecting CXX compiler ABI info
+[0.197s] -- Detecting CXX compiler ABI info - done
+[0.202s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.203s] -- Detecting CXX compile features
+[0.203s] -- Detecting CXX compile features - done
+[0.205s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.319s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.383s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.385s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.389s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.421s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.450s] -- Found std_msgs: 4.2.4 (/opt/ros/humble/share/std_msgs/cmake)
+[0.476s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.717s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.925s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.191s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.211s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.212s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.236s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.236s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.236s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.237s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.253s] -- Found PythonExtra: .so  
+[1.336s] -- Configuring done
+[1.389s] -- Generating done
+[1.389s] -- Build files have been written to: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces
+[1.405s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_decision_interfaces -DCMAKE_INSTALL_PREFIX=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces
+[1.408s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces -- -j8 -l8
+[1.470s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.478s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.525s] [  2%] Built target ament_cmake_python_copy_rm_decision_interfaces
+[1.855s] running egg_info
+[1.856s] creating rm_decision_interfaces.egg-info
+[1.857s] writing rm_decision_interfaces.egg-info/PKG-INFO
+[1.858s] writing dependency_links to rm_decision_interfaces.egg-info/dependency_links.txt
+[1.858s] writing top-level names to rm_decision_interfaces.egg-info/top_level.txt
+[1.864s] writing manifest file 'rm_decision_interfaces.egg-info/SOURCES.txt'
+[1.868s] reading manifest file 'rm_decision_interfaces.egg-info/SOURCES.txt'
+[1.871s] writing manifest file 'rm_decision_interfaces.egg-info/SOURCES.txt'
+[1.963s] [  2%] Built target ament_cmake_python_build_rm_decision_interfaces_egg
+[2.843s] [  4%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/all_robot_hp__functions.c.o[0m
+[2.890s] [  5%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/robot_status__functions.c.o[0m
+[2.903s] [  7%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/game_status__functions.c.o[0m
+[2.905s] [  8%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/friend_location__functions.c.o[0m
+[2.928s] [  9%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/robot_control__functions.c.o[0m
+[2.932s] [ 11%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rm_decision_interfaces/msg/detail/rfid__functions.c.o[0m
+[2.976s] [ 11%] Built target rm_decision_interfaces__cpp
+[2.997s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.018s] [ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.036s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.095s] [ 16%] [32m[1mLinking C shared library librm_decision_interfaces__rosidl_generator_c.so[0m
+[3.190s] [ 16%] Built target rm_decision_interfaces__rosidl_generator_c
+[3.213s] [ 18%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.222s] [ 21%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.223s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.438s] [ 22%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/all_robot_hp__type_support.cpp.o[0m
+[4.443s] [ 23%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/robot_status__type_support.cpp.o[0m
+[4.443s] [ 25%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/friend_location__type_support.cpp.o[0m
+[4.930s] [ 26%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/all_robot_hp__type_support.cpp.o[0m
+[4.953s] [ 28%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/game_status__type_support.cpp.o[0m
+[4.984s] [ 29%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/robot_status__type_support.cpp.o[0m
+[5.056s] [ 30%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/friend_location__type_support.cpp.o[0m
+[5.125s] [ 32%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.cpp.o[0m
+[5.131s] [ 35%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/rfid__type_support.cpp.o[0m
+[5.133s] [ 35%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/game_status__type_support.cpp.o[0m
+[5.207s] [ 36%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rm_decision_interfaces/msg/robot_control__type_support.cpp.o[0m
+[5.248s] [ 38%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/rfid__type_support.cpp.o[0m
+[5.293s] [ 39%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_c.so[0m
+[5.312s] [ 40%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/all_robot_hp__type_support.cpp.o[0m
+[5.341s] [ 42%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.c.o[0m
+[5.374s] [ 43%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rm_decision_interfaces/msg/robot_control__type_support.cpp.o[0m
+[5.445s] [ 43%] Built target rm_decision_interfaces__rosidl_typesupport_c
+[5.471s] [ 46%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/robot_status__type_support.c.o[0m
+[5.473s] [ 46%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/robot_status__type_support.cpp.o[0m
+[5.581s] [ 47%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/friend_location__type_support.c.o[0m
+[5.675s] [ 49%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/game_status__type_support.c.o[0m
+[5.731s] [ 50%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/all_robot_hp__type_support_c.cpp.o[0m
+[5.745s] [ 52%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/friend_location__type_support.cpp.o[0m
+[5.750s] [ 53%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/rfid__type_support.c.o[0m
+[5.794s] [ 54%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o[0m
+[5.829s] [ 56%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rm_decision_interfaces/msg/detail/robot_control__type_support.c.o[0m
+[5.913s] [ 57%] [32m[1mLinking C shared library librm_decision_interfaces__rosidl_typesupport_introspection_c.so[0m
+[5.977s] [ 59%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/game_status__type_support.cpp.o[0m
+[5.988s] [ 59%] Built target rm_decision_interfaces__rosidl_typesupport_introspection_c
+[6.020s] [ 60%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/rfid__type_support.cpp.o[0m
+[6.237s] [ 61%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rm_decision_interfaces/msg/detail/robot_control__type_support.cpp.o[0m
+[6.315s] [ 63%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_cpp.so[0m
+[6.408s] [ 63%] Built target rm_decision_interfaces__rosidl_typesupport_cpp
+[6.428s] [ 64%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/robot_status__type_support_c.cpp.o[0m
+[6.807s] [ 66%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/friend_location__type_support.cpp.o[0m
+[6.836s] [ 67%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/friend_location__type_support_c.cpp.o[0m
+[6.842s] [ 69%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/game_status__type_support.cpp.o[0m
+[6.843s] [ 70%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/game_status__type_support_c.cpp.o[0m
+[6.968s] [ 71%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/rfid__type_support_c.cpp.o[0m
+[6.974s] [ 73%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/rfid__type_support.cpp.o[0m
+[7.042s] [ 74%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[7.076s] [ 76%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rm_decision_interfaces/msg/detail/robot_control__type_support_c.cpp.o[0m
+[7.160s] [ 76%] Built target rm_decision_interfaces__rosidl_typesupport_introspection_cpp
+[7.187s] [ 77%] [32mBuilding CXX object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rm_decision_interfaces/msg/detail/dds_fastrtps/robot_control__type_support.cpp.o[0m
+[7.760s] [ 78%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[7.943s] [ 78%] Built target rm_decision_interfaces__rosidl_typesupport_fastrtps_c
+[8.157s] [ 80%] [32m[1mLinking CXX shared library librm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[8.238s] [ 80%] Built target rm_decision_interfaces__rosidl_typesupport_fastrtps_cpp
+[8.258s] [ 80%] Built target rm_decision_interfaces
+[8.269s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[9.287s] [ 81%] Built target rm_decision_interfaces__py
+[9.308s] [ 84%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_robot_status_s.c.o[0m
+[9.309s] [ 84%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_all_robot_hp_s.c.o[0m
+[9.309s] [ 85%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_friend_location_s.c.o[0m
+[9.313s] [ 87%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_game_status_s.c.o[0m
+[9.318s] [ 88%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_robot_control_s.c.o[0m
+[9.322s] [ 90%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rm_decision_interfaces/msg/_rfid_s.c.o[0m
+[9.472s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/librm_decision_interfaces__rosidl_generator_py.so[0m
+[9.501s] [ 91%] Built target rm_decision_interfaces__rosidl_generator_py
+[9.516s] [ 92%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[9.517s] [ 94%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[9.517s] [ 95%] [32mBuilding C object CMakeFiles/rm_decision_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[9.593s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.629s] [ 97%] Built target rm_decision_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[9.630s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.630s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.661s] [100%] Built target rm_decision_interfaces__rosidl_typesupport_introspection_c__pyext
+[9.667s] [100%] Built target rm_decision_interfaces__rosidl_typesupport_c__pyext
+[9.677s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces -- -j8 -l8
+[9.769s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces
+[9.774s] -- Install configuration: ""
+[9.774s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/ament_index/resource_index/rosidl_interfaces/rm_decision_interfaces
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rfid.h
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/all_robot_hp.h
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__functions.c
+[9.775s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__struct.h
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__type_support.h
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__functions.c
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__functions.c
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__struct.h
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__type_support.h
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__functions.c
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__type_support.h
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__functions.c
+[9.776s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__functions.c
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__struct.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__type_support.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__struct.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__struct.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__functions.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__functions.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__type_support.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__functions.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__struct.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__functions.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.h
+[9.777s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__functions.h
+[9.778s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__functions.h
+[9.778s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/robot_status.h
+[9.778s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/robot_control.h
+[9.778s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/game_status.h
+[9.778s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_generator_c__visibility_control.h
+[9.778s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/friend_location.h
+[9.779s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/library_path.sh
+[9.779s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/library_path.dsv
+[9.779s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_c.so
+[9.780s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_c.so" to ""
+[9.780s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces
+[9.780s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg
+[9.780s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.780s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail
+[9.780s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_fastrtps_c.h
+[9.780s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_fastrtps_c.h
+[9.781s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_c.h
+[9.781s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_c.h
+[9.781s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h
+[9.781s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__rosidl_typesupport_fastrtps_c.h
+[9.781s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_c.so
+[9.781s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[9.781s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces
+[9.781s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg
+[9.781s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.782s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__type_support.c
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__type_support.c
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__rosidl_typesupport_introspection_c.h
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_c.h
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__type_support.c
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_c.h
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_c.h
+[9.782s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_introspection_c.h
+[9.783s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_introspection_c.h
+[9.783s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__type_support.c
+[9.783s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__type_support.c
+[9.783s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.c
+[9.783s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_c.so
+[9.784s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[9.784s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_c.so
+[9.784s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_c.so" to ""
+[9.784s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces
+[9.784s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg
+[9.784s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/robot_status.hpp
+[9.784s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail
+[9.784s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__struct.hpp
+[9.784s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__traits.hpp
+[9.785s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__builder.hpp
+[9.785s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__struct.hpp
+[9.785s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__struct.hpp
+[9.785s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__builder.hpp
+[9.785s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__traits.hpp
+[9.785s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__traits.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__traits.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__builder.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__traits.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__builder.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__struct.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__struct.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__builder.hpp
+[9.786s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__traits.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__builder.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__struct.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/robot_control.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/all_robot_hp.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/friend_location.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rfid.hpp
+[9.787s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/game_status.hpp
+[9.787s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces
+[9.787s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg
+[9.788s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail
+[9.788s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_fastrtps_cpp.hpp
+[9.788s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_fastrtps_cpp.hpp
+[9.788s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/dds_fastrtps
+[9.788s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_fastrtps_cpp.hpp
+[9.788s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__rosidl_typesupport_fastrtps_cpp.hpp
+[9.788s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp
+[9.789s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__rosidl_typesupport_fastrtps_cpp.hpp
+[9.789s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.789s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[9.789s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.789s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces
+[9.790s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg
+[9.790s] -- Up-to-date: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__rosidl_typesupport_introspection_cpp.hpp
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__rosidl_typesupport_introspection_cpp.hpp
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/all_robot_hp__type_support.cpp
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__rosidl_typesupport_introspection_cpp.hpp
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/rfid__type_support.cpp
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp
+[9.790s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__type_support.cpp
+[9.791s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__rosidl_typesupport_introspection_cpp.hpp
+[9.791s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_control__type_support.cpp
+[9.791s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/robot_status__type_support.cpp
+[9.791s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/friend_location__type_support.cpp
+[9.791s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/include/rm_decision_interfaces/rm_decision_interfaces/msg/detail/game_status__rosidl_typesupport_introspection_cpp.hpp
+[9.791s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_cpp.so
+[9.792s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[9.792s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_cpp.so
+[9.792s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_typesupport_cpp.so" to ""
+[9.792s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/pythonpath.sh
+[9.792s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/pythonpath.dsv
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.793s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_status_s.c
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_friend_location_s.c
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_control.py
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_game_status_s.c
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_rfid.py
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_all_robot_hp_s.c
+[9.794s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_all_robot_hp.py
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_game_status.py
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_friend_location.py
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_rfid_s.c
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_status.py
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/__init__.py
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_control_s.c
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.795s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.796s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.796s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/__init__.py
+[9.796s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[9.796s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/_rm_decision_interfaces_s.ep.rosidl_typesupport_c.c
+[9.796s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/librm_decision_interfaces__rosidl_generator_py.so
+[9.826s] Listing '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces'...
+[9.826s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/__init__.py'...
+[9.826s] Listing '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg'...
+[9.826s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/__init__.py'...
+[9.827s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_all_robot_hp.py'...
+[9.827s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_friend_location.py'...
+[9.827s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_game_status.py'...
+[9.827s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_rfid.py'...
+[9.827s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_control.py'...
+[9.828s] Compiling '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/msg/_robot_status.py'...
+[9.829s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.829s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.829s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.830s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.830s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.830s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages/rm_decision_interfaces/rm_decision_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.830s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_py.so
+[9.831s] -- Set runtime path of "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib/librm_decision_interfaces__rosidl_generator_py.so" to ""
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/AllRobotHP.idl
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RobotStatus.idl
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/FriendLocation.idl
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/GameStatus.idl
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RFID.idl
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RobotControl.idl
+[9.831s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/AllRobotHP.msg
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RobotStatus.msg
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/FriendLocation.msg
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/GameStatus.msg
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RFID.msg
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/msg/RobotControl.msg
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/ament_index/resource_index/package_run_dependencies/rm_decision_interfaces
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/ament_index/resource_index/parent_prefix_path/rm_decision_interfaces
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/ament_prefix_path.sh
+[9.832s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/ament_prefix_path.dsv
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/path.sh
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/environment/path.dsv
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.bash
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.sh
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.zsh
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/local_setup.dsv
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/package.dsv
+[9.833s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/ament_index/resource_index/packages/rm_decision_interfaces
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_cExport.cmake
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_cExport-noconfig.cmake
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.834s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cExport.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_cppExport.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.835s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cppExport.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_pyExport.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/export_rm_decision_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake-extras.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[9.836s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[9.837s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.837s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.837s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfacesConfig.cmake
+[9.837s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/cmake/rm_decision_interfacesConfig-version.cmake
+[9.837s] -- Installing: /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/share/rm_decision_interfaces/package.xml
+[9.839s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_decision_interfaces

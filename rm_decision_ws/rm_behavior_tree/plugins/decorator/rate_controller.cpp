@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/include/plugins/decorator/rate_controller.hpp"
+#include "plugins/decorator/rate_controller.hpp"
 
 #include <chrono>
 #include <string>

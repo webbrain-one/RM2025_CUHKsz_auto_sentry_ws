@@ -1,0 +1,6 @@
+{
+  "package_name": "btcpp_ros2_interfaces",
+  "non_idl_tuples": [
+    "/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/BehaviorTree.ROS2/btcpp_ros2_interfaces:action/Sleep.action"
+  ]
+}

@@ -1,0 +1,97 @@
+[  7%] Built target rate_controller
+[ 15%] Built target rm_behavior_tree
+[ 23%] Built target is_game_time
+[ 30%] Built target is_status_ok
+[ 38%] Built target is_attacked
+[ 46%] Built target is_detect_enemy
+[ 53%] Built target retreat
+[ 61%] Built target sub_all_robot_hp
+[ 69%] Built target sub_robot_status
+[ 76%] Built target sub_game_status
+[ 84%] Built target sub_armors
+[35m[1mConsolidate compiler generated dependencies of target move_around[0m
+[ 88%] [32mBuilding CXX object CMakeFiles/move_around.dir/plugins/action/move_around.cpp.o[0m
+In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:[m[K In static member function ‘[01m[Kstatic BT::PortsList rm_behavior_tree::MoveAroundAction::providedPorts()[m[K’:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:30:21:[m[K [01;31m[Kerror: [m[K‘[01m[Krm_decision_interfaces[m[K’ was not declared in this scope
+   30 |       BT::InputPort<[01;31m[Krm_decision_interfaces[m[K::msg::RobotStatus>("message")};
+      |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:30:11:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   30 |       BT::[01;31m[KInputPort<rm_decision_interfaces::msg::RobotStatus>[m[K("message")};
+      |           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:30:62:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KInputPort<<expression error> >(const char [8])[m[K’
+   30 |      [01;31m[KBT::InputPort<rm_decision_interfaces::msg::RobotStatus>("message")[m[K};
+      |      [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:21[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/leaf_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/action_node.h:22[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:8[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:470:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> std::pair<std::__cxx11::basic_string<char>, BT::PortInfo> BT::InputPort(BT::StringView, BT::StringView)[m[K’
+  470 | [01;36m[KInputPort[m[K(StringView name, StringView description = {})
+      | [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:470:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:30:62:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   30 |      [01;31m[KBT::InputPort<rm_decision_interfaces::msg::RobotStatus>("message")[m[K};
+      |      [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:21[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/leaf_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/action_node.h:22[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:8[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:540:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class DefaultT> std::pair<std::__cxx11::basic_string<char>, BT::PortInfo> BT::InputPort(BT::StringView, const DefaultT&, BT::StringView)[m[K’
+  540 | [01;36m[KInputPort[m[K(StringView name, const DefaultT& default_value, StringView description)
+      | [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/basic_types.h:540:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:30:62:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   30 |      [01;31m[KBT::InputPort<rm_decision_interfaces::msg::RobotStatus>("message")[m[K};
+      |      [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:30:73:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[K{BT::InputPort(BT::StringView, BT::StringView) [with T = int; BT::StringView = std::basic_string_view<char>](std::basic_string_view<char>()), BT::InputPort(BT::StringView, BT::StringView) [with T = float; BT::StringView = std::basic_string_view<char>](std::basic_string_view<char>()), <expression error>}[m[K’ from ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[KBT::PortsList[m[K’ {aka ‘[01m[Kstd::unordered_map<std::__cxx11::basic_string<char>, BT::PortInfo>[m[K’}
+   30 |    BT::InputPort<rm_decision_interfaces::msg::RobotStatus>("message")[01;31m[K}[m[K;
+      |                                                                      [01;31m[K^[m[K
+      |                                                                      [01;31m[K|[m[K
+      |                                                                      [01;31m[K<brace-enclosed initializer list>[m[K
+
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior_tree::MoveAroundAction::onStart()[m[K’:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:20:23:[m[K [01;31m[Kerror: [m[K‘[01m[Krm_decision_interfaces[m[K’ was not declared in this scope
+   20 |   auto msg = getInput<[01;31m[Krm_decision_interfaces[m[K::msg::RobotStatus>("message");
+      |                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:20:14:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   20 |   auto msg = [01;31m[KgetInput<rm_decision_interfaces::msg::RobotStatus>[m[K("message");
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:20:64:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krm_behavior_tree::MoveAroundAction::getInput<<expression error> >(const char [8])[m[K’
+   20 | uto msg = [01;31m[KgetInput<rm_decision_interfaces::msg::RobotStatus>("message")[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/leaf_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/action_node.h:22[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:8[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:547:15:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::Result BT::TreeNode::getInput(const string&, T&) const[m[K’
+  547 | inline Result [01;36m[KTreeNode[m[K::getInput(const std::string& key, T& destination) const
+      |               [01;36m[K^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:547:15:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:20:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   20 | uto msg = [01;31m[KgetInput<rm_decision_interfaces::msg::RobotStatus>("message")[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp/leaf_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp/action_node.h:22[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:8[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:257:29:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::Expected<T> BT::TreeNode::getInput(const string&) const[m[K’
+  257 |   [[nodiscard]] Expected<T> [01;36m[KgetInput[m[K(const std::string& key) const
+      |                             [01;36m[K^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp/tree_node.h:257:29:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:20:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   20 | uto msg = [01;31m[KgetInput<rm_decision_interfaces::msg::RobotStatus>("message")[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/move_around.dir/build.make:76: CMakeFiles/move_around.dir/plugins/action/move_around.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:492: CMakeFiles/move_around.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

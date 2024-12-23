@@ -1,0 +1,36 @@
+[0.009s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8
+[0.048s] [  7%] Built target rate_controller
+[0.049s] [ 15%] Built target rm_behavior_tree
+[0.065s] [ 23%] Built target is_game_time
+[0.081s] [ 30%] Built target is_status_ok
+[0.099s] [ 38%] Built target is_attacked
+[0.116s] [ 46%] Built target is_detect_enemy
+[0.126s] [35m[1mConsolidate compiler generated dependencies of target retreat[0m
+[0.143s] [ 50%] [32mBuilding CXX object CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o[0m
+[3.923s] [ 53%] [32m[1mLinking CXX shared library libretreat.so[0m
+[4.186s] [ 53%] Built target retreat
+[4.199s] [ 57%] [32mBuilding CXX object CMakeFiles/sub_all_robot_hp.dir/plugins/action/sub_all_robot_hp.cpp.o[0m
+[11.145s] [ 61%] [32m[1mLinking CXX shared library libsub_all_robot_hp.so[0m
+[11.671s] [ 61%] Built target sub_all_robot_hp
+[11.684s] [ 65%] [32mBuilding CXX object CMakeFiles/sub_robot_status.dir/plugins/action/sub_robot_status.cpp.o[0m
+[14.060s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[14.061s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[14.061s]                  from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/include/behaviortree_ros2/bt_topic_sub_node.hpp:19[m[K,
+[14.061s]                  from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/sub_robot_status.hpp:4[m[K,
+[14.061s]                  from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/sub_robot_status.cpp:1[m[K:
+[14.061s] [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/sub_robot_status.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior_tree::SubRobotStatusAction::onTick(const std::shared_ptr<rm_decision_interfaces::msg::RobotStatus_<std::allocator<void> > >&)[m[K’:
+[14.061s] [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/sub_robot_status.cpp:19:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = struct rm_decision_interfaces::msg::RobotStatus_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct rm_decision_interfaces::msg::RobotStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kshooter_heat[m[K’
+[14.061s]    19 |       std::to_string(last_msg->[01;31m[Kshooter_heat[m[K).c_str());
+[14.061s]       |                                [01;31m[K^~~~~~~~~~~~[m[K
+[16.049s] gmake[2]: *** [CMakeFiles/sub_robot_status.dir/build.make:76: CMakeFiles/sub_robot_status.dir/plugins/action/sub_robot_status.cpp.o] Error 1
+[16.049s] gmake[1]: *** [CMakeFiles/Makefile2:390: CMakeFiles/sub_robot_status.dir/all] Error 2
+[16.049s] gmake: *** [Makefile:146: all] Error 2
+[16.051s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '2': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8

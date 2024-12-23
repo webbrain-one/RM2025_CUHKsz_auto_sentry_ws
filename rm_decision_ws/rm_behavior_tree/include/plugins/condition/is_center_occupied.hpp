@@ -24,7 +24,7 @@ public:
   {
     return {
       BT::InputPort<rm_decision_interfaces::msg::GameStatus>("message"),
-    }
+    };
   }
 };
 }  // namespace rm_behavior_tree

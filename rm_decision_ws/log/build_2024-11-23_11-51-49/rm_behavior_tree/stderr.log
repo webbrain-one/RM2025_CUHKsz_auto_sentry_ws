@@ -1,0 +1,8 @@
+In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/move_around.cpp:1[m[K:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/move_around.hpp:11:10:[m[K [01;31m[Kfatal error: [m[Krm_decision_interfaces/msg/RobotStatus.hpp: No such file or directory
+   11 | #include [01;31m[K"rm_decision_interfaces/msg/RobotStatus.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/move_around.dir/build.make:76: CMakeFiles/move_around.dir/plugins/action/move_around.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:492: CMakeFiles/move_around.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/condition/is_game_time.hpp"
+#include "plugins/condition/is_game_time.hpp"
 
 namespace rm_behavior_tree
 {
@@ -16,7 +16,7 @@ BT::NodeStatus IsGameTimeCondition::checkGameStart()
   getInput("lower_remain_time", lower_remain_time);
   getInput("higher_remain_time", higher_remain_time);
   if (!msg) {
-    // std::cout << "missing required input [game_status]" << '\n';
+    std::cout << "missing required input [game_status]" << '\n';
     return BT::NodeStatus::FAILURE;
   }
 

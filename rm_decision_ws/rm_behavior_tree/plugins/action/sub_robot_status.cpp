@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/action/sub_robot_status.hpp"
+#include "plugins/action/sub_robot_status.hpp"
 
 namespace rm_behavior_tree
 {
@@ -16,7 +16,7 @@ BT::NodeStatus SubRobotStatusAction::onTick(
   {
     RCLCPP_DEBUG(
       logger(), "[%s] new message, shooter_heat: %s", name().c_str(),
-      std::to_string(last_msg->shooter_heat).c_str());
+      std::to_string(last_msg->shooter_17mm_1_barrel_heat).c_str());
     setOutput("robot_status", *last_msg);
   }
   return BT::NodeStatus::SUCCESS;

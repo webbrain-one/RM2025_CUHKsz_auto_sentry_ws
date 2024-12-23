@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/action/sub_game_status.hpp"
+#include "plugins/action/sub_game_status.hpp"
 
 namespace rm_behavior_tree
 {

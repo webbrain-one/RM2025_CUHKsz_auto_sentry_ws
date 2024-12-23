@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target rate_controller[0m
+[35m[1mConsolidate compiler generated dependencies of target rm_behavior_tree[0m
+[  7%] Built target rate_controller
+[ 15%] Built target rm_behavior_tree
+[35m[1mConsolidate compiler generated dependencies of target is_game_time[0m
+[ 23%] Built target is_game_time
+[35m[1mConsolidate compiler generated dependencies of target is_status_ok[0m
+[ 30%] Built target is_status_ok
+[35m[1mConsolidate compiler generated dependencies of target is_attacked[0m
+[ 38%] Built target is_attacked
+[35m[1mConsolidate compiler generated dependencies of target is_detect_enemy[0m
+[ 46%] Built target is_detect_enemy
+[ 50%] [32mBuilding CXX object CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o[0m
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/retreat.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Kplugins/action/retreat_action.hpp: No such file or directory
+    1 | #include [01;31m[K"plugins/action/retreat_action.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/retreat.dir/build.make:76: CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:327: CMakeFiles/retreat.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

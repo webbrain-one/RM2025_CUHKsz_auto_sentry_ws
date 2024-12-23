@@ -1,0 +1,37 @@
+[0.012s] Invoking command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8
+[0.041s] [35m[1mConsolidate compiler generated dependencies of target rate_controller[0m
+[0.041s] [35m[1mConsolidate compiler generated dependencies of target rm_behavior_tree[0m
+[0.053s] [  6%] Built target rate_controller
+[0.058s] [ 13%] Built target rm_behavior_tree
+[0.059s] [35m[1mConsolidate compiler generated dependencies of target is_game_time[0m
+[0.072s] [ 20%] Built target is_game_time
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target is_status_ok[0m
+[0.092s] [ 26%] Built target is_status_ok
+[0.099s] [35m[1mConsolidate compiler generated dependencies of target is_attacked[0m
+[0.111s] [ 33%] Built target is_attacked
+[0.118s] [35m[1mConsolidate compiler generated dependencies of target is_detect_enemy[0m
+[0.131s] [ 40%] Built target is_detect_enemy
+[0.138s] [35m[1mConsolidate compiler generated dependencies of target is_center_occupied[0m
+[0.150s] [ 43%] [32mBuilding CXX object CMakeFiles/is_center_occupied.dir/plugins/condition/is_center_occupied.cpp.o[0m
+[1.759s] [ 46%] [32m[1mLinking CXX shared library libis_center_occupied.so[0m
+[1.893s] [ 46%] Built target is_center_occupied
+[1.906s] [ 50%] [32mBuilding CXX object CMakeFiles/retreat.dir/plugins/action/retreat.cpp.o[0m
+[5.470s] [ 53%] [32m[1mLinking CXX shared library libretreat.so[0m
+[5.699s] [ 53%] Built target retreat
+[5.713s] [ 56%] [32mBuilding CXX object CMakeFiles/occupy_center.dir/plugins/action/occupy_center.cpp.o[0m
+[7.734s] In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/include/behaviortree_ros2/bt_action_node.hpp:23[m[K,
+[7.734s]                  from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/occupy_center.hpp:4[m[K,
+[7.734s]                  from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/occupy_center.cpp:1[m[K:
+[7.734s] /opt/ros/humble/include/behaviortree_cpp/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&, ExtraArgs ...) [with T = rm_behavior_tree::OccupyCenter; ExtraArgs = {}; std::string = std::__cxx11::basic_string<char>][m[K’:
+[7.734s] [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/occupy_center.cpp:92:61:[m[K   required from here
+[7.734s] [01m[K/opt/ros/humble/include/behaviortree_cpp/bt_factory.h:379:21:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: [registerNode]: since you have a static method providedPorts(),
+[7.734s] you MUST add a constructor with signature:
+[7.734s] (const std::string&, const NodeConfig&)
+[7.734s] 
+[7.734s]   379 |       static_assert([01;31m[K!(has_static_ports_list && !param_constructable)[m[K,
+[7.734s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.734s] [01m[K/opt/ros/humble/include/behaviortree_cpp/bt_factory.h:379:21:[m[K [01;36m[Knote: [m[K‘[01m[K((!(bool)has_static_ports_list) || ((bool)param_constructable))[m[K’ evaluates to false
+[8.468s] gmake[2]: *** [CMakeFiles/occupy_center.dir/build.make:76: CMakeFiles/occupy_center.dir/plugins/action/occupy_center.cpp.o] Error 1
+[8.468s] gmake[1]: *** [CMakeFiles/Makefile2:394: CMakeFiles/occupy_center.dir/all] Error 2
+[8.468s] gmake: *** [Makefile:146: all] Error 2
+[8.470s] Invoked command in '/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree' returned '2': CMAKE_PREFIX_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_samples:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_decision_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/auto_aim_interfaces/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/rm_behavior_tree/lib:/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/btcpp_ros2_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/build/rm_behavior_tree -- -j8 -l8

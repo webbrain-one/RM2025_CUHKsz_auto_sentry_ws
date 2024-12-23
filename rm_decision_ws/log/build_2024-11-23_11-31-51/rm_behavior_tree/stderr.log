@@ -1,0 +1,20 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/install/behaviortree_ros2/include/behaviortree_ros2/bt_topic_sub_node.hpp:19[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/action/sub_robot_status.hpp:4[m[K,
+                 from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/sub_robot_status.cpp:1[m[K:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/sub_robot_status.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus rm_behavior_tree::SubRobotStatusAction::onTick(const std::shared_ptr<rm_decision_interfaces::msg::RobotStatus_<std::allocator<void> > >&)[m[K’:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/action/sub_robot_status.cpp:19:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = struct rm_decision_interfaces::msg::RobotStatus_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct rm_decision_interfaces::msg::RobotStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kshooter_heat[m[K’
+   19 |       std::to_string(last_msg->[01;31m[Kshooter_heat[m[K).c_str());
+      |                                [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/sub_robot_status.dir/build.make:76: CMakeFiles/sub_robot_status.dir/plugins/action/sub_robot_status.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:390: CMakeFiles/sub_robot_status.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

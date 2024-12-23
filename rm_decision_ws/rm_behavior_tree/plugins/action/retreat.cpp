@@ -1,4 +1,4 @@
-#include "rm_behavior_tree/plugins/action/retreat_action.hpp"
+#include "plugins/action/retreat.hpp"
 
 namespace rm_behavior_tree
 {
@@ -111,8 +111,5 @@ BT::NodeStatus RetreatAction::onFailure(BT::ActionNodeErrorCode error)
 
 } // namespace rm_behavior_tree
 
-#include "behaviortree_cpp/bt_factory.h"
-BT_REGISTER_NODES(factory)
-{
-    factory.registerNodeType<rm_behavior_tree::RetreatAction>("RetreatAction");
-}
+#include "behaviortree_ros2/plugins.hpp"
+CreateRosNodePlugin(rm_behavior_tree::RetreatAction, "Retreat");

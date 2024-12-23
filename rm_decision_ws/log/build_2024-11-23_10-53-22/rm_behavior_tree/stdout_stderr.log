@@ -1,0 +1,19 @@
+[  7%] Built target rate_controller
+[ 15%] Built target rm_behavior_tree
+[35m[1mConsolidate compiler generated dependencies of target is_game_time[0m
+[ 23%] Built target is_game_time
+[ 26%] [32mBuilding CXX object CMakeFiles/is_status_ok.dir/plugins/condition/is_status_ok.cpp.o[0m
+[ 30%] [32m[1mLinking CXX shared library libis_status_ok.so[0m
+[ 30%] Built target is_status_ok
+[ 34%] [32mBuilding CXX object CMakeFiles/is_attacked.dir/plugins/condition/is_attacked.cpp.o[0m
+[ 38%] [32m[1mLinking CXX shared library libis_attacked.so[0m
+[ 38%] Built target is_attacked
+[ 42%] [32mBuilding CXX object CMakeFiles/is_detect_enemy.dir/plugins/condition/is_detect_enemy.cpp.o[0m
+In file included from [01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/plugins/condition/is_detect_enemy.cpp:1[m[K:
+[01m[K/home/nvida2/RM2025_CUHKsz_auto_sentry_ws/rm_decision_ws/rm_behavior_tree/include/plugins/condition/is_detect_enemy.hpp:4:10:[m[K [01;31m[Kfatal error: [m[Kauto_aim_interfaces/msg/detail/armors__struct.hpp: No such file or directory
+    4 | #include [01;31m[K<auto_aim_interfaces/msg/detail/armors__struct.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/is_detect_enemy.dir/build.make:76: CMakeFiles/is_detect_enemy.dir/plugins/condition/is_detect_enemy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:297: CMakeFiles/is_detect_enemy.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
