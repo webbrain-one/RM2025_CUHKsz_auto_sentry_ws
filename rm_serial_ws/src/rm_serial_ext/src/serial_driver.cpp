@@ -2,10 +2,10 @@
 
 namespace ext_serial_driver
 {
-    Port::Port(int thread_num)
+    Port::Port(int thread_num) : owned_ctx_{new IoContext(thread_num)}, serial_driver_{new drivers::serial_driver::SerialDriver(*owned_ctx_)}
     {
-        owned_ctx_ = std::make_unique<IoContext>(thread_num);
-        serial_driver_ = std::make_unique<drivers::serial_driver::SerialDriver>(*owned_ctx_);
+        // RCLCPP_INFO(get_logger(), "Port Initialized!");
+        printf("[INFO] Port Initialized!\n");
     }
     Port::~Port()
     {

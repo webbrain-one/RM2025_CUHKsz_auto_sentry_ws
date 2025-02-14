@@ -3,12 +3,11 @@
 namespace ext_serial_driver
 {
     UPSerialDriver::UPSerialDriver(const rclcpp::NodeOptions &options)
-        : Node("rm_serial_ext_up", options)
+        : Node("rm_serial_ext_up", options), port_{new Port(2)}
     {
-        port_ = std::make_unique<Port>(2);
         RCLCPP_INFO(get_logger(), "Start UPSerialDriver!");
 
-        port_->getParams("/dev/up_serial", 115200, "none", "none", "1");
+        port_->getParams("/dev/ttyACM0", 115200, "none", "none", "1");
 
         all_robot_hp_pub_ =
             this->create_publisher<rm_decision_interfaces::msg::AllRobotHP>("/all_robot_hp", 3);
@@ -60,7 +59,7 @@ namespace ext_serial_driver
                     data.resize(sizeof(UpReceivePacket) - 1);
                     port_->serial_driver_->port()->receive(data);
                     data.insert(data.begin(), header[0]);
-                    UpReceivePacket packet = fromUpVector(data);
+                    UpReceivePacket packet = fromVector<UpReceivePacket>(data);
 
                     bool crc_ok =
                         crc16::Verify_CRC16_Check_Sum(reinterpret_cast<const uint8_t *>(&packet), sizeof(packet));

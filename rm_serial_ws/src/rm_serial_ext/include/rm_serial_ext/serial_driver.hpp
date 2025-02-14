@@ -3,6 +3,7 @@
 
 // ros2
 #include <rclcpp/rclcpp.hpp>
+#include <rclcpp/logging.hpp>
 // C++ system
 #include <future>
 #include <memory>
@@ -27,12 +28,13 @@ namespace ext_serial_driver
 		// Serial port
 		std::unique_ptr<drivers::serial_driver::SerialPortConfig> device_config_;
 		std::string device_name_;
+		std::unique_ptr<IoContext> owned_ctx_; // IoContext 定义thread个数
 		std::unique_ptr<drivers::serial_driver::SerialDriver> serial_driver_;
 
 		std::thread receive_thread_;
 
-	private:
-		std::unique_ptr<IoContext> owned_ctx_; // IoContext 定义thread个数
+		// private:
+		// 	std::unique_ptr<IoContext> owned_ctx_; // IoContext 定义thread个数
 	};
 }
 

@@ -3,12 +3,11 @@
 namespace ext_serial_driver
 {
     DOWNSerialDriver::DOWNSerialDriver(const rclcpp::NodeOptions &options)
-        : Node("rm_serial_ext_down", options)
+        : Node("rm_serial_ext_down", options), port_{new Port(2)}
     {
-        port_ = std::make_unique<Port>(2);
         RCLCPP_INFO(get_logger(), "Start DOWNSerialDriver!");
 
-        port_->getParams("/dev/down_serial", 115200, "none", "none", "1");
+        port_->getParams("/dev/ttyACM1", 115200, "none", "none", "1");
 
         // Create Publisher
         rc_msg_pub_ =
@@ -71,7 +70,7 @@ namespace ext_serial_driver
                     port_->serial_driver_->port()->receive(data);
 
                     data.insert(data.begin(), header[0]);
-                    DownReceivePacket packet = fromDownVector(data);
+                    DownReceivePacket packet = fromVector<DownReceivePacket>(data);
 
                     bool crc_ok =
                         crc16::Verify_CRC16_Check_Sum(reinterpret_cast<const uint8_t *>(&packet), sizeof(packet));

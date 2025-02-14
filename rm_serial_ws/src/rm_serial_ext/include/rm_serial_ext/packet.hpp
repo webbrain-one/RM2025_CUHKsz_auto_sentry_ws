@@ -48,6 +48,18 @@ namespace ext_serial_driver
 		bool team_color;
 		bool is_attacked;
 
+		uint16_t chassis_power_limit;
+		uint16_t shooter_barrel_heat_limit;
+		uint16_t shooter_17mm_1_barrel_heat;
+		float chassis_power;
+		uint16_t chassis_power_buffer;
+
+		float x;
+		float y;
+		float angle;
+
+		uint16_t event_data;
+
 		uint16_t checksum = 0;
 	} __attribute__((packed));
 
@@ -78,37 +90,37 @@ namespace ext_serial_driver
 		uint16_t checksum = 0;
 	} __attribute__((packed));
 
-	inline UpReceivePacket fromUpVector(const std::vector<uint8_t> &data)
-	{
-		UpReceivePacket packet;
-		std::copy(data.begin(), data.end(), reinterpret_cast<uint8_t *>(&packet));
-		return packet;
-	}
+	// inline UpReceivePacket fromUpVector(const std::vector<uint8_t> &data)
+	// {
+	// 	UpReceivePacket packet;
+	// 	std::copy(data.begin(), data.end(), reinterpret_cast<uint8_t *>(&packet));
+	// 	return packet;
+	// }
 
-	inline RCSendPacket fromVector(const std::vector<uint8_t> &data)
-	{
-		RCSendPacket packet;
-		std::copy(data.begin(), data.end(), reinterpret_cast<uint8_t *>(&packet));
-		return packet;
-	}
+	// inline RCSendPacket fromVector(const std::vector<uint8_t> &data)
+	// {
+	// 	RCSendPacket packet;
+	// 	std::copy(data.begin(), data.end(), reinterpret_cast<uint8_t *>(&packet));
+	// 	return packet;
+	// }
 
-	inline std::vector<uint8_t> toVector(const NavSendPacket &data)
-	{
-		std::vector<uint8_t> packet(sizeof(NavSendPacket));
-		std::copy(
-			reinterpret_cast<const uint8_t *>(&data),
-			reinterpret_cast<const uint8_t *>(&data) + sizeof(NavSendPacket), packet.begin());
-		return packet;
-	}
+	// inline std::vector<uint8_t> toVector(const NavSendPacket &data)
+	// {
+	// 	std::vector<uint8_t> packet(sizeof(NavSendPacket));
+	// 	std::copy(
+	// 		reinterpret_cast<const uint8_t *>(&data),
+	// 		reinterpret_cast<const uint8_t *>(&data) + sizeof(NavSendPacket), packet.begin());
+	// 	return packet;
+	// }
 
-	inline std::vector<uint8_t> toVector(const RCSendPacket &data)
-	{
-		std::vector<uint8_t> packet(sizeof(RCSendPacket));
-		std::copy(
-			reinterpret_cast<const uint8_t *>(&data),
-			reinterpret_cast<const uint8_t *>(&data) + sizeof(RCSendPacket), packet.begin());
-		return packet;
-	}
+	// inline std::vector<uint8_t> toVector(const RCSendPacket &data)
+	// {
+	// 	std::vector<uint8_t> packet(sizeof(RCSendPacket));
+	// 	std::copy(
+	// 		reinterpret_cast<const uint8_t *>(&data),
+	// 		reinterpret_cast<const uint8_t *>(&data) + sizeof(RCSendPacket), packet.begin());
+	// 	return packet;
+	// }
 
 	// down packet
 	struct DownReceivePacket
@@ -154,19 +166,41 @@ namespace ext_serial_driver
 
 	} __attribute__((packed));
 
-	inline DownReceivePacket fromDownVector(const std::vector<uint8_t> &data)
+	// inline DownReceivePacket fromDownVector(const std::vector<uint8_t> &data)
+	// {
+	// 	DownReceivePacket packet;
+	// 	std::copy(data.begin(), data.end(), reinterpret_cast<uint8_t *>(&packet));
+	// 	return packet;
+	// }
+
+	// inline std::vector<uint8_t> toVector(const SendPacket &data)
+	// {
+	// 	std::vector<uint8_t> packet(sizeof(SendPacket));
+	// 	std::copy(
+	// 		reinterpret_cast<const uint8_t *>(&data),
+	// 		reinterpret_cast<const uint8_t *>(&data) + sizeof(SendPacket), packet.begin());
+	// 	return packet;
+	// }
+
+	/********************************************************/
+	/* template                                             */
+	/********************************************************/
+
+	template <typename T>
+	inline T fromVector(const std::vector<uint8_t> &data)
 	{
-		DownReceivePacket packet;
+		T packet;
 		std::copy(data.begin(), data.end(), reinterpret_cast<uint8_t *>(&packet));
 		return packet;
 	}
 
-	inline std::vector<uint8_t> toVector(const SendPacket &data)
+	template <typename T>
+	inline std::vector<uint8_t> toVector(const T &data)
 	{
-		std::vector<uint8_t> packet(sizeof(SendPacket));
+		std::vector<uint8_t> packet(sizeof(T));
 		std::copy(
-			reinterpret_cast<const uint8_t *>(&data),
-			reinterpret_cast<const uint8_t *>(&data) + sizeof(SendPacket), packet.begin());
+			reinterpret_cast<const uint8_t *>(&data), reinterpret_cast<const uint8_t *>(&data) + sizeof(T),
+			packet.begin());
 		return packet;
 	}
 
