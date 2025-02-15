@@ -6,7 +6,7 @@
 
 启动rm_serial_ext指令
 ```bash
-ros2 launch rm_serial_ext serial_driver.launch.py
+ros2 launch serial_bringup serial_driver.launch.py
 ```
 
 固定串口ttyACM0, ttyACM1
