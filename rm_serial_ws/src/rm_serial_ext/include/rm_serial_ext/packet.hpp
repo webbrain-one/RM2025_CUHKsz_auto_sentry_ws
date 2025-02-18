@@ -58,7 +58,7 @@ namespace ext_serial_driver
 		float y;
 		float angle;
 
-		uint16_t event_data;
+		uint32_t event_data;
 
 		uint16_t checksum = 0;
 	} __attribute__((packed));
